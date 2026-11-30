@@ -1,0 +1,1472 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "generatedAt": "2026-11-30T04:34:09.290Z",
+  "items": [
+    {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "publishedAt": "2026-11-24T13:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "ac2f786b30f6d457"
+    },
+    {
+      "title": "Searching for distant planets with Astra",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "publishedAt": "2026-11-24T11:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "7758c04a629331bf"
+    },
+    {
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "7e14b56be6744308"
+    },
+    {
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "summary": "",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "89a905d5eae9fa3e"
+    },
+    {
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "a3c9028eefd69cfd"
+    },
+    {
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
+      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "author": "",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "research",
+      "id": "a7a0adf7d6c734e3"
+    },
+    {
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
+      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "author": "Robby Stein",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "research",
+      "id": "4f5fe20de68e9dfd"
+    },
+    {
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
+      "publishedAt": "2026-11-19T18:00:00.000Z",
+      "author": "Lucia Loher, Nora Kassner",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "research",
+      "id": "056cf0b58a3dbace"
+    },
+    {
+      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
+      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
+      "publishedAt": "2026-11-19T17:00:00.000Z",
+      "author": "",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "research",
+      "id": "63610b904de29506"
+    },
+    {
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+      "publishedAt": "2026-11-18T17:00:00.000Z",
+      "author": "Angus Logan",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "research",
+      "id": "0191a8cf5007a7e3"
+    },
+    {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "publishedAt": "2026-11-24T13:07:53.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "research",
+      "id": "616293296550946f"
+    },
+    {
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "publishedAt": "2026-11-23T16:59:40.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "research",
+      "id": "895b540db6a8889e"
+    },
+    {
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
+      "summary": "",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "research",
+      "id": "fd9bebbff7e69286"
+    },
+    {
+      "title": "Genie 4 is now available",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available",
+      "summary": "",
+      "publishedAt": "2026-11-18T18:13:42.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "research",
+      "id": "ca9ca0837de1673f"
+    },
+    {
+      "title": "Introducing Gemini 4 Hydrogen",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
+      "summary": "",
+      "publishedAt": "2026-11-12T18:00:50.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "research",
+      "id": "5b69826eead48a96"
+    },
+    {
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "summary": "",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "c2bd7953104652e4"
+    },
+    {
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "summary": "",
+      "publishedAt": "2026-11-26T11:37:17.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "a734da9d3a1d8760"
+    },
+    {
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "summary": "",
+      "publishedAt": "2026-11-26T05:05:36.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "3d2697b636d74b83"
+    },
+    {
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "summary": "",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "819f2bb8e324e5e7"
+    },
+    {
+      "title": "Where scientists draw the line on AI agents",
+      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "summary": "",
+      "publishedAt": "2026-11-25T18:52:55.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "88bd06d7e0e9b82f"
+    },
+    {
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around unders…",
+      "publishedAt": "2026-11-29T23:58:09.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "e079ec726cf17149"
+    },
+    {
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
+      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+      "publishedAt": "2026-11-29T22:28:22.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "e4cec6c9ac7277f2"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them with…",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "e9d4642a1f7c3555"
+    },
+    {
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "publishedAt": "2026-11-28T06:28:23.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "26a48ef67e2ddeb1"
+    },
+    {
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts",
+      "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat ma…",
+      "publishedAt": "2026-11-28T02:50:55.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "2d2735a204cee46e"
+    },
+    {
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
+      "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io…",
+      "publishedAt": "2026-11-27T23:57:17.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "9e4ae7f8dcf438b2"
+    },
+    {
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
+      "summary": "There’s a lot of online drama around potential Claude sabotage and general trust in Anthropic , but we’re hesitant to give it more full title story treatment at this point barring further evidence (see below). In it’s place we’re choosing to highlight the coding data market, which has multiple ~1 year old statups all making $~100m/year in data contracts for frontier labs: View post on X ↗ Fortunately we have just the right episode today - with G2i as a co-organizer and sponsor of AIE Code, now…",
+      "publishedAt": "2026-11-28T03:45:59.000Z",
+      "author": "swyx .ai",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "category": "research",
+      "id": "ca54f43c56dfbb3b"
+    },
+    {
+      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
+      "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger engagements, and when it makes sense to build a data operation in-house. We also get into what the labs are buying. A good training task should sit just ahead of what a model can do today. Gabe explains how senior engineers design the task, choos…",
+      "publishedAt": "2026-11-27T22:19:18.000Z",
+      "author": "Latent.Space",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "category": "research",
+      "id": "bf74e6c19e53c3fd"
+    },
+    {
+      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
+      "summary": "Open video on YouTube ↗ Clay wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg, Head of AI at Clay, about what it takes to build go-to-market infrastructure that any agent can use. Jeff joined Clay when it acquired Avenue , the ops alerting startup he cofounded. At the time, Clay had about 50 people, and Avenue had five. AI w…",
+      "publishedAt": "2026-11-26T23:02:48.000Z",
+      "author": "Basil Chatha",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "category": "research",
+      "id": "5a4d59a63415e415"
+    },
+    {
+      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
+      "summary": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in the /human folder and immediately tries the throw. He also built a Mac Dock that switched modes, used it, and realized he cared more about noticing when he got distracted. We get into what Thariq changed his mind about with coding agents, how a dec…",
+      "publishedAt": "2026-11-25T22:28:01.000Z",
+      "author": "Latent.Space",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "category": "research",
+      "id": "ccba21fa22726029"
+    },
+    {
+      "title": "Open-source AI without Jensen",
+      "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+      "summary": "The resignation of Nvidia CEO Jensen Huang is a major setback for the US development of an open model ecosystem. Nvidia still has the financial interests in supporting open models, which are to avoid concentration in power among a few customers who would develop their own chips and reduce Nvidia’s profits, but supporting the open ecosystem is a tricky puzzle more than an engineering problem to grind out a solution on. Nvidia’s business operations are famously extremely dependent on Jensen as an…",
+      "publishedAt": "2026-11-14T12:23:15.000Z",
+      "author": "Nathan Lambert",
+      "sourceId": "interconnects",
+      "sourceName": "Interconnects",
+      "category": "research",
+      "id": "0d9881f0040b505a"
+    },
+    {
+      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
+      "url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now Chinese researchers optimize Huawei chips with a kernel improvement benchmark: …AscendGYM will help China do its own form of RSI… Researchers with the Shenzhen Loop Area Institute, a Chinese research organization, have built and released AscendGYM, “a kernel optimization benchmark for Ascend NPUs”. The purpose of AscendGYM is to make it easier to use AI to develop…",
+      "publishedAt": "2026-11-23T14:11:17.000Z",
+      "author": "Jack Clark",
+      "sourceId": "import-ai",
+      "sourceName": "Import AI",
+      "category": "research",
+      "id": "8fa568a491333824"
+    },
+    {
+      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "url": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI systems are getting good at sub-contracting to make themselves better: …AI can now productively spend money to improve itself… Researchers have developed FrontierML, a benchmark “that measures how well agents turn capital into model performance on challenging, end-to-end machine learning tasks.” It shows that tod…",
+      "publishedAt": "2026-11-16T14:01:15.000Z",
+      "author": "Jack Clark",
+      "sourceId": "import-ai",
+      "sourceName": "Import AI",
+      "category": "research",
+      "id": "1ac8bff457518893"
+    },
+    {
+      "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+      "url": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI Science startup converts a quantum conjecture into a theorem: …An evocative taste of the singularity… In the same way a few years ago it went from remarkable to unremarkable to see computers gain the ability to identify objects in images, we’re now in an era where it’s rapidly going from remarkable to unremarkabl…",
+      "publishedAt": "2026-11-09T13:31:34.000Z",
+      "author": "Jack Clark",
+      "sourceId": "import-ai",
+      "sourceName": "Import AI",
+      "category": "research",
+      "id": "f212b578030fd2b6"
+    },
+    {
+      "title": "AI is straining America’s open records systems",
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems",
+      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he got rather busy. Panton used to get a request every year or so from a company called SmartProcure for “all purchasing records,” covering ever…",
+      "publishedAt": "2026-11-25T10:00:00.000Z",
+      "author": "Matthew King",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "category": "research",
+      "id": "9294811a4f3de0cc"
+    },
+    {
+      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we approach model sentience and moral status,” Anthropic wrote—which is to say it takes the possibility more seriously than any other AI company—it might adopt more rules and restrictions than its competi…",
+      "publishedAt": "2026-11-23T17:36:08.000Z",
+      "author": "James O'Donnell",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "category": "research",
+      "id": "1cbc6e20db8b79bc"
+    },
+    {
+      "title": "The most misunderstood graph in AI just got a major update",
+      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update",
+      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, which was widely shared— and widely misinterpreted , owing to the complexity of the measures it used. METR evaluated models by having them attempt a large suite of tasks, each of which…",
+      "publishedAt": "2026-11-20T18:15:15.000Z",
+      "author": "Grace Huckins",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "category": "research",
+      "id": "4526cba5e8b31b82"
+    },
+    {
+      "title": "The AI Hype Index: AI is everywhere",
+      "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere",
+      "summary": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to the supermarket, and perhaps you’ll slip on a pool of melted ice cream congealing on the floor thanks to an AI-assisted cyberattack . You go to the movies and see Sam Altman being played with nausea…",
+      "publishedAt": "2026-11-18T14:42:44.000Z",
+      "author": "Amit Katwala",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "category": "research",
+      "id": "d7b1dd912a6a6e0b"
+    },
+    {
+      "title": "This smell startup says its AI nose is as good as a human’s",
+      "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans",
+      "summary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data for what AI startup Osmo calls the world’s first foundation model for smell. The company’s goal, says founder Alex Wiltschko, is “to give computers a sense of smell.” “Scent molecules are really the only language most…",
+      "publishedAt": "2026-11-18T10:20:30.000Z",
+      "author": "Amit Katwala",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "category": "research",
+      "id": "7f2b5fe41513a1d1"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "author": "Terrence O’Brien",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "b0f15c006da9c15c"
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "author": "Terrence O’Brien",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "8f57e8b29d474fb6"
+    },
+    {
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+      "publishedAt": "2026-11-27T14:00:00.000Z",
+      "author": "Allison Johnson",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "803beb022f0e1d66"
+    },
+    {
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]",
+      "publishedAt": "2026-11-26T09:54:40.000Z",
+      "author": "Terrence O’Brien",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "83e41de8930fbdc9"
+    },
+    {
+      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]",
+      "publishedAt": "2026-11-25T21:51:26.000Z",
+      "author": "Charles Pulliam-Moore",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "f0e58bd708ddeef4"
+    },
+    {
+      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling",
+      "summary": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...",
+      "publishedAt": "2026-11-25T19:30:00.000Z",
+      "author": "Atharva Joshi",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Developer",
+      "category": "research",
+      "id": "f09aeb2897d18148"
+    },
+    {
+      "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers",
+      "summary": "Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world...",
+      "publishedAt": "2026-11-24T18:44:05.000Z",
+      "author": "Atharva Joshi",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Developer",
+      "category": "research",
+      "id": "c0d507596078021a"
+    },
+    {
+      "title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
+      "url": "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core",
+      "summary": "Market data arrives as a stream of trades and quotes: every execution, bid, and ask, timestamped to the microsecond. Preparing this data for AI-based market...",
+      "publishedAt": "2026-11-24T17:00:00.000Z",
+      "author": "Liana Mikaelyan",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Developer",
+      "category": "research",
+      "id": "aeea7456d8046f44"
+    },
+    {
+      "title": "What’s New for Game Developers: AI Animation and RTX Tools",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools",
+      "summary": "This month’s NVIDIA game development updates help teams bring new graphics, animation, and local AI capabilities into their engines while balancing image...",
+      "publishedAt": "2026-11-24T17:00:00.000Z",
+      "author": "Phillip Singh",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Developer",
+      "category": "research",
+      "id": "2144450e43e277e0"
+    },
+    {
+      "title": "BAIR at CoRL 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026",
+      "summary": "The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies. November 9–12, 2026 Austin, Texas All times CST · UTC−6 33 Main-conference papers 4 Late-breaking results (LBR) po…",
+      "publishedAt": "2026-11-09T09:00:00.000Z",
+      "author": "",
+      "sourceId": "bair",
+      "sourceName": "BAIR",
+      "category": "research",
+      "id": "fe47b1cd654f40c2"
+    },
+    {
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Python",
+        "stars": "28,851",
+        "starsToday": "1,221"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "f6c3adbf52c79b31"
+    },
+    {
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Shell",
+        "stars": "330,023",
+        "starsToday": "826"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "8c6014a36ca90e3f"
+    },
+    {
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Python",
+        "stars": "68,325",
+        "starsToday": "622"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "5dd922e14c0ccf9b"
+    },
+    {
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Python",
+        "stars": "73,117",
+        "starsToday": "353"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "b03e856411c0697d"
+    },
+    {
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor plugin specification and official plugins",
+      "publishedAt": "",
+      "metrics": {
+        "language": "TypeScript",
+        "stars": "20,427",
+        "starsToday": "175"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "a50d216def4cada3"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "TypeScript",
+        "stars": "213,101",
+        "starsToday": "655"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "e9dbf459bd01dca3"
+    },
+    {
+      "title": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "summary": "The official NGINX Open Source repository.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "C",
+        "stars": "33,893",
+        "starsToday": "94"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "9251c307f3bced37"
+    },
+    {
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "publishedAt": "",
+      "metrics": {
+        "language": "C++",
+        "stars": "13,187",
+        "starsToday": "101"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "d151114122a96cf9"
+    },
+    {
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "HTML",
+        "stars": "75,628",
+        "starsToday": "530"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "9c939c7199afd9a6"
+    },
+    {
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Python",
+        "stars": "77,624",
+        "starsToday": "552"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "b88590c43555a909"
+    },
+    {
+      "title": "Art of play in the age of AI",
+      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai",
+      "summary": "As kids, we spent hours tinkering and building and just messing with things. As an adult, I could watch my own young kiddos figure out how certain shapes and movement work all day. Through that play, we improved our problem-solving and language skills, and it’s probably not a stretch to say it was good for our early engineering skills. In this era of development now, we’re starting to get a taste of that again. We’re experimenting more, and taking in more changes, because it’s all new! For the…",
+      "publishedAt": "2026-11-25T16:00:00.000Z",
+      "author": "Polly Davidson, Cassidy Williams",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub Blog",
+      "category": "opensource",
+      "id": "4d22e35f54c91e8c"
+    },
+    {
+      "title": "How to choose the next safe step in application modernization",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
+      "summary": "A request to modernize an application often starts with a technology question: Which framework should replace the old one? Before you choose, find out what still works. Then collect evidence that can act as a regression net for that behavior and show where modernization is necessary. I used an evidence-first method on four public applications, from a small Node.js game to a large Java enterprise resource planning (ERP) application. Each needed a different treatment, but the way I collected evid…",
+      "publishedAt": "2026-11-25T15:00:00.000Z",
+      "author": "Sam Quakenbush",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub Blog",
+      "category": "opensource",
+      "id": "bbd93c6708a57349"
+    },
+    {
+      "title": "These are the gifts developers will actually want",
+      "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
+      "summary": "Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the guides are quite right for that special person. That is, until this one came along. As long as that person in your life is a developer. We won’t say it’s the definitive guide for the developer in your life (or for your…",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "author": "Lavinia Sfetcu",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub Blog",
+      "category": "opensource",
+      "id": "927e02a5f82d0df2"
+    },
+    {
+      "title": "The best things in open source are built together",
+      "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together",
+      "summary": "In 2026, public contributions on GitHub soared to 2.5 billion , more than double last year’s total of 1.12 billion. It goes to show how open source remains a powerful mechanism for developers to build, share, and grow communities. Open source is how I began my GitHub journey. I contributed to Processing Foundation by adding alt-text to images on the p5.js website. This was the first time I felt included in a software development space as someone with a background in traditional fine arts and de…",
+      "publishedAt": "2026-11-19T16:00:00.000Z",
+      "author": "Katie Liu",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub Blog",
+      "category": "opensource",
+      "id": "4e521c21205fa9b1"
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summary": "",
+      "publishedAt": "2026-11-29T23:39:37.000Z",
+      "author": "nhatcher",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50693649",
+      "metrics": {
+        "points": 220,
+        "comments": 101
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "59e083d4ab06643a"
+    },
+    {
+      "title": "Post-Quantum Encryption Adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "summary": "",
+      "publishedAt": "2026-11-29T23:31:48.000Z",
+      "author": "mfiguiere",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50693569",
+      "metrics": {
+        "points": 159,
+        "comments": 65
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "54b9728e14f4c5fc"
+    },
+    {
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness",
+      "summary": "",
+      "publishedAt": "2026-11-30T03:49:48.000Z",
+      "author": "multifasciatus",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50695539",
+      "metrics": {
+        "points": 12,
+        "comments": 1
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "c4afd8bce9303573"
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "summary": "",
+      "publishedAt": "2026-11-29T19:54:02.000Z",
+      "author": "bifftastic",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50691466",
+      "metrics": {
+        "points": 318,
+        "comments": 277
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "090d8ba26feb9723"
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often",
+      "summary": "",
+      "publishedAt": "2026-11-29T17:02:54.000Z",
+      "author": "madflojo",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50689816",
+      "metrics": {
+        "points": 335,
+        "comments": 85
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "5c96c2cd7ab82d13"
+    },
+    {
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions",
+      "summary": "",
+      "publishedAt": "2026-11-29T23:36:54.000Z",
+      "author": "hackthemack",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50693623",
+      "metrics": {
+        "points": 66,
+        "comments": 17
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "53e4de74a3828841"
+    },
+    {
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "summary": "",
+      "publishedAt": "2026-11-30T01:08:47.000Z",
+      "author": "ComputedCamp995",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50694426",
+      "metrics": {
+        "points": 57,
+        "comments": 8
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "736bcfb92a8cdfb0"
+    },
+    {
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory",
+      "summary": "",
+      "publishedAt": "2026-11-29T23:36:19.000Z",
+      "author": "ingve",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50693617",
+      "metrics": {
+        "points": 75,
+        "comments": 37
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "e9ee4dff204a9915"
+    },
+    {
+      "title": "How to Brew Solar Powered Coffee",
+      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee",
+      "summary": "",
+      "publishedAt": "2026-11-27T17:07:31.000Z",
+      "author": "Sir_Twist",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50669096",
+      "metrics": {
+        "points": 33,
+        "comments": 20
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "04dfbeefd5dddb3b"
+    },
+    {
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "summary": "",
+      "publishedAt": "2026-11-29T23:02:27.000Z",
+      "author": "ondas",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50693315",
+      "metrics": {
+        "points": 376,
+        "comments": 165
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "5ce53e2da3ef14f0"
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "summary": "",
+      "publishedAt": "2026-11-29T17:12:02.000Z",
+      "author": "hvp1621",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50689903",
+      "metrics": {
+        "points": 209,
+        "comments": 70
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "e83e3f33e3f554d7"
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "summary": "",
+      "publishedAt": "2026-11-29T17:26:09.000Z",
+      "author": "basilgohar",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50690043",
+      "metrics": {
+        "points": 213,
+        "comments": 102
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "bbfc2c0e109be6c8"
+    },
+    {
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "url": "https://www.qbitai.com/2026/11/513820.html",
+      "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+      "publishedAt": "2026-11-30T03:41:09.000Z",
+      "author": "量子位的朋友们",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "6e821ae9f8f22cf8"
+    },
+    {
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "summary": "",
+      "publishedAt": "2026-11-30T00:41:41.000Z",
+      "author": "贾浩楠",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "bf0a951fae4c51ea"
+    },
+    {
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "summary": "",
+      "publishedAt": "2026-11-29T14:27:27.000Z",
+      "author": "Jay",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "3b42d492a4f65551"
+    },
+    {
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "summary": "",
+      "publishedAt": "2026-11-29T14:27:14.000Z",
+      "author": "Jay",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "298c116d6fd752e8"
+    },
+    {
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "summary": "",
+      "publishedAt": "2026-11-29T06:48:54.000Z",
+      "author": "林, 方舟",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "55254259dfa718d0"
+    },
+    {
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "summary": "",
+      "publishedAt": "2026-11-29T06:37:47.000Z",
+      "author": "林, 方舟",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "e7f64d462b156c1b"
+    },
+    {
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "summary": "",
+      "publishedAt": "2026-11-29T04:53:48.000Z",
+      "author": "林, 方舟",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "709c1096883e6008"
+    },
+    {
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "summary": "让安全训练持续获得新的挑战与反馈",
+      "publishedAt": "2026-11-29T04:23:23.000Z",
+      "author": "Jay",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "b4fd1d1ffce497cb"
+    },
+    {
+      "title": "阶跃认领匿名模型 HungerG，印奇透露 Step 5 即将正式发布",
+      "url": "https://www.leiphone.com/category/industrynews/BbhZRGijC6fr7gWS.html",
+      "summary": "11 月 30 日，阶跃星辰官方发布一则预热视频，配文“HungerG, step into the light. Step 5 is coming.”，正式认领近期在海外开发者社区引发广泛关注的匿名模型 HungerG。随后，阶跃星辰董事长印奇也在社交平台发布该视频，进一步透露了模型相关信息：“HungerG，灵感来自《饥饿游戏》。它是 Step 5 的早期测试版本，和 Step 5 Preview 使用相同架构，但更聪明、也更高效。这几天看到很多开发者在测 HungerG，反馈很硬核，感谢社区的力量。Step 5 马上来，敬请期待！” 此前，HungerG 在未公开研发团队、模型架构及参数等信息的情况下登陆 OpenCode、Qoder 两大编程平台，凭借在编程和复杂任务执行中的出色表现，迅速吸引全球开发者参与测试，火速冲进 OpenCode 周总调用量前三。与此同时，HungerG 在响应速度、推理效率、任务完成耗时等方面展现出优势，引发开发者广泛讨论，其背后的研发团队也成为社区关注的焦点。 随着 HungerG 的身份揭晓，阶跃新一代旗舰基座模型 Step 5 正式进入发布倒…",
+      "publishedAt": "2026-11-30T02:25:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "486348d9ed7e4d59"
+    },
+    {
+      "title": "别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息",
+      "url": "https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html",
+      "summary": "要闻提示 1.SK海力士员工，人均全年奖金或近400万元 2.娃哈哈核心生产基地突发停工！多条生产线被曝暂停，半个月仍未恢复 3.张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的 4.品胜大规模召回近1.2万个充电宝：涉及6款产品，存在过热风险 5.百度董事会12月10日将审议首次现金股息，拟进一步提升股东回报 6.董明珠直播中爆粗口训斥员工！曾坦言骂员工并无恶意，是因为觉得他笨 7.韩国主播直播展开iPhone Duo时屏幕直接碎裂，瞬间大量漏液 8.马斯克畅想：SpaceX未来市值将达128000000000000000000美元 今日头条 SK海力士员工，人均全年奖金或近400万元 11 月 29 日消息，存储芯片行情持续火热，SK海力士、三星半导体三季度盈利暴增，两家公司的员工也将收获丰厚奖金。 据韩媒报道，据估算，仅今年第三季度，SK海力士员工人均计提绩效奖金就达到2.3亿韩元（约合114.8万元人民币）。截至9月，员工累计人均计提奖金升至5.02亿韩元（约合250.5万元人民币）。若全年营业利润达到券商预测值，人均奖金将增至约7.85亿韩元（约合391.7万元人民币）…",
+      "publishedAt": "2026-11-30T01:36:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "03defd06a93e812c"
+    },
+    {
+      "title": "海尔大暖通整合效应显现：1+1大于2",
+      "url": "https://www.leiphone.com/category/industrynews/UxUmx7fcoEJ07i9D.html",
+      "summary": "2025年，海尔大暖通正式完成整合，战略核心直指“协同做大，系统提效”。时至今日，这场整合的成果已经显现：整体体现出来的不是简单的1+1资源累加，而是产生了大于2的乘数效应。家用空调、商用空调、热泵、热水器、净水等各个产业均实现了逆势增长。这个大于2的效应，究竟是怎么出来的？ 从单打独斗到协同共享，重构内部效率模型 效应的第一层，来源于内部机制的彻底重塑。过去，各产业线如同单打独斗的独立兵团，如今则是底层能力全面拉通的协同共享。 在研发端，从“各自为战”转向“技术共享”。 过去空调、热泵、热水器分属不同体系，重复攻关多；整合后，底层研发平台得以打通。例如，家空与商空的电控平台拉通整合，内外机通讯协议实现互配。各板块技术共享避免了重复研发，并实现优势互补，大幅缩短了新品落地周期，也提高了产品的可靠性与兼容性。 在供应链与制造端，从“单点采购”转向“产能协同”。 通用零部件实现集中采购，提升了议价权；制造端则实现了柔性共享。同一条产线，既能生产家用热泵，也能无缝切换生产商用多联机。这不仅接住了双11等旺季的脉冲需求，更实现了显著的降本增效。 在服务与运维端，从“多头对接、被动响应”转向“…",
+      "publishedAt": "2026-11-30T00:02:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "6a16cd4ff536a82b"
+    },
+    {
+      "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+      "url": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html",
+      "summary": "一个AI应用从想法到落地，往往要跨过不少门槛： 从开发环境搭建、数据预处理，到模型训练微调、推理部署上线，每一步都离不开算力的支撑，也需要计算资源、运行环境、数据存储和任务调度的协同配合。 但对很多企业和开发者来说，这些环节往往分散在不同的平台和系统中：开发环境需要反复配置，数据需要在集群之间迁移，训练任务需要协调资源，模型上线后还要重新部署和管理。研发与运维的时间，常常消耗在环境对齐、资源协调和系统切换上。 能不能让AI开发的每一步，都在同一个平台完成？ 能！共绩科技持续升级平台产品能力，将底层算力调度与上层 AI 训推服务深度结合。 11月27日，在深圳第28届中国国际高新技术成果交易会和北京2026东升全球创业者峰会上双城联动，全新升级发布共绩算力云平台。 从开发调试、数据处理，到模型训练、微调与在线推理，共绩算力云平台将AI训推服务与算力资源管理整合进同一平台，面向大模型厂商、AI应用团队、高校科研院所提供一站式AI全流程训推服务。 01 共绩算力云平台 到底升级了什么？ 1. 一站式覆盖 AI 训推全流程 平台新增开发机、Job 批处理、分布式训练三类产品，并与原有弹性部署…",
+      "publishedAt": "2026-11-28T02:40:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "47740726e0f2cb1e"
+    },
+    {
+      "title": "独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资",
+      "url": "https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html",
+      "summary": "“AI算力的成本中心正在从‘计算’转向‘连接’。” 雷峰网·鲸犀独家获悉，MicroLED 高速光互连芯片与光引擎研发商「闪科光联」近日完成数千万元人民币天使轮融资。 种子轮由励石创投独家投资，天使轮由商汤国香、长石资本、厚雪资本联合领投，险峰长青（K2）、磐霖资本、小苗朗程、柯熙创投等多家产业基金共同跟投。 鲸犀进一步获悉，闪科光联成立于 2026 年 9 月，创始人周秋桂博士毕业于美国弗吉尼亚大学，师从“全球 APD 之父” Joe C. Campbell 院士，回国后任职于华工科技，并从零组建了硅光团队。 此后，周秋桂共同参与创立了熹联光芯，主导光电融合这一新架构的落地与量产。从经历来看，周秋桂完整走过了两代光互连技术的产业化。 团队上，闪科光联的核心技术团队来自华为美研所、美国高通、华工正源等企业，在光电芯片、先进封装、高速光模块领域拥有 20 年以上经验。 据周秋桂等闪科光联人士透露，公司以 MicroLED 光互连技术为核心，瞄准 AI 算力基础设施中“连接比计算更贵”的结构性瓶颈，致力于为下一代数据中心、AI集群和超算中心提供低成本、低功耗、高带宽密度的新一代互连方案。…",
+      "publishedAt": "2026-11-27T19:14:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "ca88020c5c1279fa"
+    },
+    {
+      "title": "独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资",
+      "url": "https://www.leiphone.com/category/weiwu/TThdKrM8psZJIudr.html",
+      "summary": "雷峰网·鲸犀独家报道，微水清洁技术研发商「润泽智造」近期完成数百万元人民币天使轮融资，由一家市场化投资机构领投，金隼投资担任独家财务顾问。 润泽智造成立于 2025 年，旗下品牌“羽鸣 eoomii”主打的产品是一款便携式微水洗澡机。 据鲸犀了解，这款产品仅重约 4.9 千克，将清洗与烘干整合为一套“微水洗干一体”的自动化流程，聚焦于缺水环境下的个人清洁日用场景。 也就是说，洗澡过程中的清洁、污水回收、晾干等步骤都可以用一台机器完成，取代了传统的固定浴室和大量水流冲洗。 在团队上，创始人常若飞是一位连续创业者，有 15 年连续创业经验与 3 次成功创业经历，曾任深圳华科精密仪器研发负责人，首个创业项目「若天科技」年营业额 500 万元。 2020 年至 2024 年，常若飞独立研发便携微水洗澡机，攻克洗干一体技术，羽鸣 eoomii 的诞生也源于此。 此外，技术总监尹建泼曾就职于比亚迪第三事业部，并在深圳利达华领导开发了中国首款手机钢化膜；海外业务负责人谢石桥和内容负责人李墨岩都有多年行业经验，核心团队覆盖技术、海外与品牌。 鲸犀从接近该团队的投资方处了解到，润泽智造目前掌握三项关键…",
+      "publishedAt": "2026-11-27T19:06:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "799f3ccbe621ba50"
+    },
+    {
+      "title": "天文学家在月球表面下发现巨大隧道证据",
+      "url": "https://www.solidot.org/story?sid=86022",
+      "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；另外两个位于 Wollaston 陨石坑附近。它们的引力特征都指向一个宽度不足 2 公里、藏在约 100 米岩层之下的隧道结构。",
+      "publishedAt": "2026-11-29T12:44:08.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "4939e8072654ea19"
+    },
+    {
+      "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+      "url": "https://www.solidot.org/story?sid=86021",
+      "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 2027 年 1 月 1 日起停止支持；14% 的网站仍然运行 2022 年 11 月 28 日起停止支持 PHP 7.4。",
+      "publishedAt": "2026-11-29T12:00:22.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "608184135fc10029"
+    },
+    {
+      "title": "图书作者指控英伟达做种盗版电子书",
+      "url": "https://www.solidot.org/story?sid=86020",
+      "summary": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来自影子图书馆。英伟达此举是为了从 PDF 文件中提取 token 去构建差异化模型，它还将 PDF 提取功能整合进 NeMo 管线让客户能利用其 PDF 内容。作为交换，Adobe 承诺在其部分产品中使用英伟达的大模型。诉状指控英伟达不仅自行分发了盗版书籍，还协助他人实施侵权行为，它既直接侵权还协助侵权。",
+      "publishedAt": "2026-11-28T15:37:07.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "6f50996fdfc1de49"
+    },
+    {
+      "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+      "url": "https://www.solidot.org/story?sid=86019",
+      "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几乎不可能在合理的时间内解决。如果一种算法能在多项式时间内解决这些问题，情况将会彻底改变，互联网所依赖的安全基础可能随之动摇。最坏的情况将是 P = NP 被证明。",
+      "publishedAt": "2026-11-28T15:03:53.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "3b01568e78b969bb"
+    },
+    {
+      "title": "能在PC上启动的 Lisp machine 仅 7KB 还带个打方块",
+      "url": "https://www.solidot.org/story?sid=86018",
+      "summary": "Nala Ginrut 写道： 周末闲来无事，我让claude把我的AnimulaVM移植到PC上，Animula是目前唯一产品级能运行在10KB内存MCU里的lisp machine。 结果claude花了20分钟用汇编写了个微缩版本，可以在PC上直接启动并且进入打方块游戏，游戏是用Scheme写的，用我的Laco编译器编译的。理论上如果bios支持legacy CSM的话，是可以直接把这7KB镜像烧入软盘或者U盘直接启动的，否则只能在qemu上启动。 我认为这是AI试图挑战old-school hacker的一次例证，如果再这么搞下去，感觉人类快要完蛋了。 总之各位少年，在人类完蛋之前不打算来一局打方块吗？",
+      "publishedAt": "2026-11-28T13:34:09.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "39814f6657e80776"
+    },
+    {
+      "title": "科学家用海鸟监视关闭 AIS 信号的船只",
+      "url": "https://www.solidot.org/story?sid=86016",
+      "summary": "并非所有渔船和货船都以透明方式运营。由于它们规避监测，其对海洋野生动物的影响无法量化。一项新研究提出了一种发现未被监测船只的策略：将录音设备绑在海鸟身上。船只可通过关闭自动识别系统（AIS）追踪技术来隐匿其活动。研究人员将轻型录音设备安装在三种海鸟（北方塘鹅、韦斯特兰海燕和巴利阿里鹱，它们各自生活在不同的海洋环境中）身上。他们通过 GPS 绘制了些海鸟的活动轨迹，分析了记录各种独特船只声音的音频记录。他们发现，记录到的船只声音中有相当大一部分与 AIS 报告的活动并不重合。例如北方塘鹅平均每天在船只附近停留 68 分钟，其中至少有 22 分钟是在未被监测到的船只周围。换言之，在塘鹅捕捉到的船只音频中至少有 32% 来自未开启 AIS 的船只。研究人员指出这只是一个保守估计，实际比例可能接近 57%。",
+      "publishedAt": "2026-11-28T12:14:46.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "95807ef3744667f1"
+    },
+    {
+      "title": "Kimi 向科学家提供最高 2 万美元 API 免费额度",
+      "url": "https://www.solidot.org/story?sid=86015",
+      "summary": "Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重大突破的起点。然而受限于时间、算力与人力资源，许多值得深入探索的想法，始终未能获得应有的关注与投入。我们相信 AI 能加速科学研究，拓展探索与发现的边界，帮助研究者突破时间、资源与研究方法的局限，让更多大胆而富有想象力的科学构想从可能走向现实。”月之暗面将向入选的研究人员提供最高 20,000 美元的 Kimi API 额度（约 70 亿 token），具体金额将根据研究需求及评估结果确定。",
+      "publishedAt": "2026-11-27T16:14:48.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "e2596562a9d559a5"
+    },
+    {
+      "title": "Take-Two 无法阻止用户利用 AI 将 GTA 6 移植到 PC 上",
+      "url": "https://www.solidot.org/story?sid=86014",
+      "summary": "GTA 6 开发商 Rockstar 的母公司 Take-Two 与微软和索尼签署了独占协议，这款备受瞩目的大作目前只有主机版本，PC 版本发布时间未知。但在 AI 工具的帮助下 PC 玩家正以惊人的速度将 GTA 6 移植到 PC 上。Take-Two 已采取行动，试图遏制这一行为：他们通过 DMCA 通知从 GitHub 上删除了逾 3000 个相关库。但这并没有放缓 PC 版本的移植速度。移植者们已经能利用 AMD 中端显卡 9070XT 和 FSR 超分辨率技术在 Linux 上实现稳定运行 30+ FPS。",
+      "publishedAt": "2026-11-27T15:59:17.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "9f0005b95ef69941"
+    },
+    {
+      "title": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+      "url": "https://www.infoq.cn/article/b0LGQxtxjwT0PQ2ETaCu",
+      "summary": "",
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "author": "作者：Matt Saunders",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "f73bb74051dda3e1"
+    },
+    {
+      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+      "summary": "",
+      "publishedAt": "2026-11-30T11:00:00.000Z",
+      "author": "Sergio De Simone",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "44428cd0a7e508a4"
+    },
+    {
+      "title": "Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验",
+      "url": "https://www.infoq.cn/article/mUVdzXxz31yQeu027alx",
+      "summary": "",
+      "publishedAt": "2026-11-30T10:51:12.000Z",
+      "author": "Arm",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "73570e7e0cce35da"
+    },
+    {
+      "title": "从微服务到智能体：分布式系统的下一次演进",
+      "url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59",
+      "summary": "",
+      "publishedAt": "2026-11-30T10:12:33.000Z",
+      "author": "作者：Mallika Rao",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "948688a219ab02ad"
+    },
+    {
+      "title": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6",
+      "summary": "",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "author": "AICon 全球人工智能开发与应用大会",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "decb17d6b5c31cdc"
+    },
+    {
+      "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+      "url": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR",
+      "summary": "",
+      "publishedAt": "2026-11-30T09:53:42.000Z",
+      "author": "褚杏娟",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "8b82b4dad535cf94"
+    },
+    {
+      "title": "Nim 下一代编译器稳定版确认了版本号：6.0.0",
+      "url": "https://www.oschina.net/news/503906",
+      "summary": "Nim 的下一个编译器 Nimony 出了 0.6.4，作者 Andreas Rumpf 在发布说明里花了大半篇幅解释一件事：为什么第一个稳定版要叫 6.0.0。 答案很简单，因为它在 2026 年发布。这套版本号是时间驱动的，不是 semver。 规则是这样的：格式仍是 major.minor.patch。major 定产品线，可预见的未来都是 6。patch 是奇数表示开发中的...",
+      "publishedAt": "2026-11-30T03:59:54.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "afed659befd2158f"
+    },
+    {
+      "title": "WIKI 知识库 v1.1.5 正式发布 v1.1 正式定版",
+      "url": "https://www.oschina.net/news/503905",
+      "summary": "这个版本解决什么问题 从 v1.1.0～v1.1.4 把评测、看板、可调参、混合检索、引用归因补齐了用户接下来会问落地的话这些能力合在一起，质量线到底过没过、调参以后怎么复跑、怎么证明没退步、证据门槛会不会太严，把真命中误杀掉。以前常见问题有如下三种情况： 功能都有了，但没有一份「定版」说明，别人不知道该以哪一版...",
+      "publishedAt": "2026-11-30T02:35:51.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "4b6b78ad4b3e5f5e"
+    },
+    {
+      "title": "👍JeeSite AI 智枢：模型、工具、智能体、表单帮填，一处配置，处处用",
+      "url": "https://www.oschina.net/news/503888",
+      "summary": "简介 JeeSite AI 基于 Spring AI 2.x 实现，结构清晰、代码简洁，既适合正式项目使用，也适合作为学习 AI 开发的参考。 这是一套可配置的 AI 能力平台。模型、工具、知识库和智能体都在后台维护，业务系统通过对话或接口使用，不需要把 AI 逻辑写死在代码里。 这里的模型、工具、MCP 服务、向量库和智能体都在管理界面维...",
+      "publishedAt": "2026-11-30T01:47:36.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "4ac7a0848e43414d"
+    },
+    {
+      "title": "Termexo v0.18.1 与 Fleet v0.1.1 发布，支持桌面悬浮监控和多机编排",
+      "url": "https://www.oschina.net/news/503887",
+      "summary": "Termexo 是一款采用 MIT 许可证的本地编程 Agent 工作台，用真实终端组织 Claude Code、Codex、OpenCode 等会话。Termexo v0.18.1 已发布，独立的多机编排工具 Termexo Fleet 也已发布 v0.1.1。两者均提供 Windows、macOS 和 Linux 安装包。 桌面悬浮窗随时显示会话状态 从 Termexo 的「工作状态」打开透明置顶悬浮窗，即...",
+      "publishedAt": "2026-11-29T16:35:57.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "9958dcd67bdd8c2a"
+    },
+    {
+      "title": "XXL-AI v1.8.0 发布｜AI 应用开发平台（可观测、定时任务、长期记忆强化）",
+      "url": "https://www.oschina.net/news/503886",
+      "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【观测】可观测性增强：观测面板 新增「会话信息」Tab，集中展示会话设置、会话统计、Token 用量、上下文已用及会话摘要等；会话观测面板同时支持观测会话消息与模型通讯，便于调试和优化Agent行为； 2、【交互】会话输入框调整：人机模式选项隐藏，非定时任务场景默认开启，...",
+      "publishedAt": "2026-11-29T16:05:06.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "cc6a0a41595eb406"
+    },
+    {
+      "title": "开源终端 uniTerm 2.0 发布：界面焕新五端支持，30+ 协议，30+ 数据库，内置 AI Agent",
+      "url": "https://www.oschina.net/news/503885",
+      "summary": "🎉 2.0：全新浮岛式界面 2.0 对软件界面做了整体重构，视觉更现代、更清爽： 浮岛式视觉：各功能面板改为悬浮卡片式呈现，层次分明、留白通透，界面更美观清爽 可停靠边栏：三个停靠边栏，所有面板均可拖动、停靠或隐藏，自由搭配你的工作区 窄窗口适配：针对移动端小屏幕优化自适应布局，小屏设备上也能舒适操作 🌍...",
+      "publishedAt": "2026-11-29T07:54:52.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "7b4b437a81ebb7e2"
+    }
+  ],
+  "reports": [
+    {
+      "id": "arxiv-cs-ai",
+      "name": "arXiv cs.AI",
+      "category": "papers",
+      "status": "error",
+      "count": 0,
+      "message": "no new arXiv submissions for cs.AI"
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "name": "arXiv cs.LG",
+      "category": "papers",
+      "status": "error",
+      "count": 0,
+      "message": "no new arXiv submissions for cs.LG"
+    },
+    {
+      "id": "arxiv-cs-cl",
+      "name": "arXiv cs.CL",
+      "category": "papers",
+      "status": "error",
+      "count": 0,
+      "message": "no new arXiv submissions for cs.CL"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "category": "research",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "category": "research",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "category": "research",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "import-ai",
+      "name": "Import AI",
+      "category": "research",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "mit-tech-review",
+      "name": "MIT Technology Review",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "the-verge-ai",
+      "name": "The Verge AI",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Developer",
+      "category": "research",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "bair",
+      "name": "BAIR",
+      "category": "research",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "category": "opensource",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "category": "opensource",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "category": "community",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "category": "cn",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "leiphone",
+      "name": "雷峰网",
+      "category": "cn",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "solidot",
+      "name": "Solidot",
+      "category": "cn",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "category": "cn",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "oschina",
+      "name": "开源中国",
+      "category": "cn",
+      "status": "ok",
+      "count": 6
+    }
+  ]
+}
