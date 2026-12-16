@@ -1,305 +1,280 @@
 {
   "date": "2026-12-16",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-15T17:06:20.604Z",
+  "generatedAt": "2026-12-16T10:20:52.955Z",
   "items": [
     {
-      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-      "url": "https://arxiv.org/abs/2612.19048",
-      "summary": "Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation a…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Kiran Pradeep, Aditya Tomar, Nihar Ranjan Sahoo, Pushpak Bhattacharyya",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "summary": "To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Haoxuan Liu, Mingjiu Yang, Yaxuan Bo, Xuesong Shen, Liyuan Jiang, Ming Kong",
       "tags": [
         "cs.AI",
-        "cs.CL"
-      ],
-      "sourceId": "arxiv-cs-ai",
-      "sourceName": "arXiv cs.AI",
-      "category": "papers",
-      "id": "97604711e9c8c476"
-    },
-    {
-      "title": "The Last Mile of Model Safety: Targeted Model Repair",
-      "url": "https://arxiv.org/abs/2612.19057",
-      "summary": "An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update t…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Pratinav Seth, Ashim Dhor, Saisab Sadhu, Soham Bhattacharjee, Hem Gosalia, Vinay Kumar Sankarapu",
-      "tags": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "sourceId": "arxiv-cs-ai",
-      "sourceName": "arXiv cs.AI",
-      "category": "papers",
-      "id": "f207636e011048d5"
-    },
-    {
-      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-      "url": "https://arxiv.org/abs/2612.19067",
-      "summary": "Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isol…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Minghao Li, Ziqian Liu, Daqian Ding, Ziyu Mao, Xiangrui Yang, Si Qin, Tianyin Xu, Yiming Qiu",
-      "tags": [
-        "cs.AI",
-        "cs.LG",
         "cs.MA"
       ],
       "sourceId": "arxiv-cs-ai",
       "sourceName": "arXiv cs.AI",
       "category": "papers",
-      "id": "9c5aea9d2aebd2f4"
+      "id": "433c98ec3607eab3"
     },
     {
-      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-      "url": "https://arxiv.org/abs/2612.19157",
-      "summary": "Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulat…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Can Yang, Xin Zhang, Zhenzhong Wang, Donglin Cao, Dazhen Lin, Min Jiang",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "url": "https://arxiv.org/abs/2612.22969",
+      "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refin…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Anirudh Khatry, Calvin Smith, Greg Durrett, Isil Dillig, Graham Neubig",
       "tags": [
         "cs.AI",
-        "cs.LG"
+        "cs.CL"
       ],
       "sourceId": "arxiv-cs-ai",
       "sourceName": "arXiv cs.AI",
       "category": "papers",
-      "id": "d8356c3310adc2b8"
+      "id": "ea499a78328c29fe"
     },
     {
-      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
-      "url": "https://arxiv.org/abs/2612.19200",
-      "summary": "Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which ex…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Rudrendu Kumar Paul, Sourav Nandy",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "url": "https://arxiv.org/abs/2612.22981",
+      "summary": "Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projec…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Luyang Si, Dongsheng Ma, Zhixiong Han, Leyi Pan, Lijie Wen",
       "tags": [
         "cs.AI",
-        "cs.LG"
-      ],
-      "sourceId": "arxiv-cs-ai",
-      "sourceName": "arXiv cs.AI",
-      "category": "papers",
-      "id": "4a7ce052dc1b0f58"
-    },
-    {
-      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
-      "url": "https://arxiv.org/abs/2612.19215",
-      "summary": "We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using loca…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Shintaro Mori, Yuto Nogata, Haruto Saito",
-      "tags": [
-        "cs.AI"
-      ],
-      "sourceId": "arxiv-cs-ai",
-      "sourceName": "arXiv cs.AI",
-      "category": "papers",
-      "id": "2f381ea358463eb2"
-    },
-    {
-      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-      "url": "https://arxiv.org/abs/2612.19228",
-      "summary": "We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-t…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Mannas AI, :, Durga Sankari S., Parshva Runwal, Hryadyansh Saraswat, Vatsal Hariramani, Mahir Jain, Aditya Ray Mishra, Uthamkumar, Lakshy…",
-      "tags": [
-        "cs.AI"
-      ],
-      "sourceId": "arxiv-cs-ai",
-      "sourceName": "arXiv cs.AI",
-      "category": "papers",
-      "id": "bd5bbee8ec7f4698"
-    },
-    {
-      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
-      "url": "https://arxiv.org/abs/2612.19234",
-      "summary": "Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Jinhao Song, Shan Liang, Yiqun Yue, Zhuhuayang Zhang, Zewei Li",
-      "tags": [
-        "cs.AI"
-      ],
-      "sourceId": "arxiv-cs-ai",
-      "sourceName": "arXiv cs.AI",
-      "category": "papers",
-      "id": "b4d8dad697ca9cac"
-    },
-    {
-      "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
-      "url": "https://arxiv.org/abs/2612.19084",
-      "summary": "Equivariant neural networks encode how predictions must change when an input is transformed. Their implementations nevertheless differ in a more consequential respect: which geometric information they store, which interactions they permit, and which outputs they can recover. This survey develops a mathematical account of these choices, emphasizing three-dim…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Mingzhe Xuan",
-      "tags": [
-        "cs.LG",
-        "stat.ML"
-      ],
-      "sourceId": "arxiv-cs-lg",
-      "sourceName": "arXiv cs.LG",
-      "category": "papers",
-      "id": "eee5e8718850c4f8"
-    },
-    {
-      "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
-      "url": "https://arxiv.org/abs/2612.19087",
-      "summary": "We derive, from first principles, the framework that sets the cost and speed of serving large language models, then invert it to ask what API prices reveal about closed-weight models. A roofline decomposition of decoding into weight fetch, KV-cache fetch, and arithmetic yields the latency and cost-per-token curves of every serving regime; a critical batch s…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Rajat Sainju",
-      "tags": [
-        "cs.LG",
-        "cs.DC"
-      ],
-      "sourceId": "arxiv-cs-lg",
-      "sourceName": "arXiv cs.LG",
-      "category": "papers",
-      "id": "bd5d81157339bd62"
-    },
-    {
-      "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
-      "url": "https://arxiv.org/abs/2612.19091",
-      "summary": "Context length remains a fundamental bottleneck for vision foundation models operating on high-resolution imagery. Current architectures rarely exceed 1M tokens, forcing practitioners to downsample inputs at the cost of fine-grained spatial information. This limitation is particularly acute in heliophysics, where satellite instruments record full-disk solar…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Sujit Roy, Johannes Schmude, Ata Akbari Asanjan, Thorsten Kurth, Rohit Lal, Kshitiz Mandal, Vishal Gaur, Harris Abdul Majid, Nikolaos Dio…",
-      "tags": [
-        "cs.LG",
-        "astro-ph.IM",
-        "astro-ph.SR",
+        "cs.CL",
         "cs.CV"
       ],
-      "sourceId": "arxiv-cs-lg",
-      "sourceName": "arXiv cs.LG",
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
       "category": "papers",
-      "id": "341e2a5424c7cbfd"
+      "id": "b1f3190a9b1addb0"
     },
     {
-      "title": "Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation",
-      "url": "https://arxiv.org/abs/2612.19098",
-      "summary": "Providers watermark the outputs of large language models partly so that a model distilled from those outputs inherits a detectable trace. We ask what happens when a student is distilled from several watermarked teachers, each holding an independent secret key: do the watermarks superpose, and can each still be detected? We give a model in which the question…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Jiayu Li",
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "url": "https://arxiv.org/abs/2612.22994",
+      "summary": "Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However,…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Huan Sun, Zhongyu Huang, Chaozhou Li, Zhekai Chen, Youbang Sun, ChaoChao Lu, Xia Hu",
+      "tags": [
+        "cs.AI",
+        "cs.LG",
+        "cs.LO"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "600b5819d24a0a44"
+    },
+    {
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "url": "https://arxiv.org/abs/2612.22997",
+      "summary": "A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because it cannot…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Connor Dilgren, Sarah Wiegreffe",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "91200c677670577e"
+    },
+    {
+      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+      "url": "https://arxiv.org/abs/2612.23011",
+      "summary": "An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe before advice, allows only prior exclusions from the quality count, and treats missing proof as unknown, not…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Yu Zhang",
+      "tags": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "347f832671bfbf7e"
+    },
+    {
+      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+      "url": "https://arxiv.org/abs/2612.23020",
+      "summary": "Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver methods, configurations, and complementary procedures. This has made it increasingly difficult to identify wh…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Hanyang Jiang, Changkun Guan, Miao Li, Danlin Li, Sikai Cheng, Pascal Van Hentenryck, Russell Bent",
+      "tags": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "ac620dead4a83c8a"
+    },
+    {
+      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+      "url": "https://arxiv.org/abs/2612.23041",
+      "summary": "Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generating arbitrary text. Yet modern vision-language models (VLMs) typically approach these problems through autoregressive (AR) generation, producing an answer token by token…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Raza Imam, Dwarikanath Mahapatra, Mohammad Yaqub",
+      "tags": [
+        "cs.AI"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "fe9024c378b1a8b0"
+    },
+    {
+      "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+      "url": "https://arxiv.org/abs/2612.23039",
+      "summary": "Constraint Acquisition and Mathematical Programming (MP) model mining from domain knowledge artifacts have been reported in ways that are hard to compare and reproduce. This is due to the absence of broadly accepted experimental protocols, the use of bespoke benchmarks, ad-hoc quality measures, incompatible data formats, and differing MP model representatio…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Tomasz P. Pawlak, Rafa{\\l} Stachowiak",
       "tags": [
         "cs.LG",
-        "cs.CR",
-        "cs.IT",
-        "math.IT",
-        "stat.ML"
+        "cs.AI"
       ],
       "sourceId": "arxiv-cs-lg",
       "sourceName": "arXiv cs.LG",
       "category": "papers",
-      "id": "011ebe6b1e2e9af3"
+      "id": "d09464e3990e1555"
     },
     {
-      "title": "Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning",
-      "url": "https://arxiv.org/abs/2612.19174",
-      "summary": "While molecular machine-learning research has devoted substantial attention to representations, architectures, and hyperparameter optimization, the impact of checkpoint selection is frequently underreported and has received limited direct study for molecular-modeling applications. In the present study, by analyzing 107,078 completed training trajectories fo…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Amin Alibakhshi, Giovanni Bussi, Daniel Heinlein, Alessandro Laio",
+      "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+      "url": "https://arxiv.org/abs/2612.23073",
+      "summary": "Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distributed in space: major arterials are densely sampled, whereas residential streets and infrequent turns have few observations. Single-resolution encoders face a granularit…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Jiayang Wu, Yonghao Wu, Wensheng Gan, Philip S. Yu",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "a2ff44fc807c4e2c"
+    },
+    {
+      "title": "Deep Latent State Propagation for Autoregressive Transformers",
+      "url": "https://arxiv.org/abs/2612.23076",
+      "summary": "We introduce Deep Latent State Propagation (DLSP), a doubled-width Prelude-Core-Coda autoregressive Transformer that passes a continuous latent state directly from near the output of one token to near the input of the next alongside causal self-attention. To train DLSP without distorting its sequential forward trajectory, we compare a parallel W-term Neuman…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Tobias Kerner",
       "tags": [
         "cs.LG"
       ],
       "sourceId": "arxiv-cs-lg",
       "sourceName": "arXiv cs.LG",
       "category": "papers",
-      "id": "507c6120cd06afec"
+      "id": "dc957350d20ca4c6"
     },
     {
-      "title": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
-      "url": "https://arxiv.org/abs/2612.19194",
-      "summary": "Entropy collapse is the standard warning sign of lost exploration in reinforcement learning with verifiable rewards (RLVR). The theory that explains it, and the methods built to counter it, describe how a policy-gradient step reshapes the next-token distribution at a fixed state. The monitored entropy is averaged over the policy's own rollouts, so it also m…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Runguo Li",
+      "title": "GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution",
+      "url": "https://arxiv.org/abs/2612.23077",
+      "summary": "Adaptive optimizers set each weight's step size from a second-moment estimate of its gradient. We study a different signal: the weight's own position in its tensor. GaussW keeps a single momentum buffer, normalises the momentum to unit root-mean-square per tensor or per row, and multiplies each coordinate's step by a Gaussian of the weight's z-score, exp(-z…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Muhammad Irfan",
       "tags": [
         "cs.LG"
       ],
       "sourceId": "arxiv-cs-lg",
       "sourceName": "arXiv cs.LG",
       "category": "papers",
-      "id": "b71038f0d69c891a"
+      "id": "d580e859b82f0c82"
     },
     {
-      "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
-      "url": "https://arxiv.org/abs/2612.19202",
-      "summary": "Zero-cost proxies rank untrained networks from a single forward/backward pass. But automatic proxy design has been studied primarily in vision. We introduce SC-ZCP-Bench, a keyword-spotting proxy-evaluation benchmark with 1{,}000 trained DS-CNN- and TC-ResNet-style architectures and three seeds per evaluation architecture. We report what is, to our knowledg…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Naeem Shahabi Sani, Ferial Najiantabriz, Shayan Shafaei, Dean F. Hougen",
+      "title": "One-Shot Collaborative Learning via Generative Data Synthesis",
+      "url": "https://arxiv.org/abs/2612.23079",
+      "summary": "Deep learning requires large volumes of training data, which are often distributively acquired across edge devices, IoT sensors, and other data-generating or collecting clients. To alleviate the substantial communication overhead associated with repeated data or model uploading, one-shot collaborative learning (CL) has emerged as a promising paradigm. Exist…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "William Weijia Zheng, Hang Liu, Ying-Jun Angela Zhang",
       "tags": [
-        "cs.LG",
-        "cs.NE",
-        "cs.SD"
+        "cs.LG"
       ],
       "sourceId": "arxiv-cs-lg",
       "sourceName": "arXiv cs.LG",
       "category": "papers",
-      "id": "cbc9bde55d3dd0e9"
+      "id": "813bb66ec2b55379"
     },
     {
-      "title": "LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models",
-      "url": "https://arxiv.org/abs/2612.19204",
-      "summary": "Speculative verification in sparse mixture-of-experts (MoE) language models activates an expanding union of distinct experts as the verification window grows, inflating device memory traffic. We introduce LuckySpec, a training-free verification framework with two modular components. First, CoPrune retains each token's top-$k_{\\min}$ routed core experts, reu…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Liangrui Li",
+      "title": "Length Feedback and Reversed Sample Rankings in Direct Preference Optimization",
+      "url": "https://arxiv.org/abs/2612.23080",
+      "summary": "Even when its inputs distinguish flipped from intact preference pairs, a meta-learner may assign more weight to the flips. We observe this reversal in direct preference optimization (DPO) for summarization under injected label noise. Among pairs whose observed labels favor the shorter summary, the implicit reward margin supplied to a two-network model ranks…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Hua Qu, Yifan Li, Xiaodong Yuan, Jihong Zhao, Zhaodong Wang",
       "tags": [
-        "cs.LG",
-        "cs.CL"
+        "cs.LG"
       ],
       "sourceId": "arxiv-cs-lg",
       "sourceName": "arXiv cs.LG",
       "category": "papers",
-      "id": "95a0e419af419b45"
+      "id": "365245bf354298a3"
     },
     {
-      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
-      "url": "https://arxiv.org/abs/2612.19047",
-      "summary": "Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance spectrum. Using copula-based dependence modeling on 4,497 models (779 deduplicated models; 714 unique base-model families) from the Open LLM Leaderboard v2, we show this assumption fails dramatically: benchmark pairs…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Raj Firke, Rajeswari Kannan",
+      "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
+      "url": "https://arxiv.org/abs/2612.23081",
+      "summary": "Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence passes and overwrite shared residual workspace. We introduce Asymmetric Two-Swe…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Keqin Xie",
+      "tags": [
+        "cs.LG"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "d1145e4ec2830316"
+    },
+    {
+      "title": "Can a weight editor still identify its target after quantization?",
+      "url": "https://arxiv.org/abs/2612.23086",
+      "summary": "A language model can keep every tested answer after compression while losing the information a particular editor needs to decide whom to update. We study corrections that identify an employee by a previous assignment. A valid move requires exactly one holder. We encode site counts in a single existing projection and prove that, under a span condition, a ran…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Dekun Yang",
+      "tags": [
+        "cs.LG"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "2bc90b9e2788e0c8"
+    },
+    {
+      "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "url": "https://arxiv.org/abs/2612.23052",
+      "summary": "Background: Patient-reported outcome measures (PROMs) typically use standardized questionnaires that may not capture individual health experiences. Natural language processing offers opportunities to predict PROM scores from free-text patient narratives, but feasibility and data requirements remain uncertain. Objective: To evaluate transformer-based models…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Arivazhagan Karunakaran, Mehul Motani, Evangelos Kontopantelis, Jose M. Valderas",
       "tags": [
         "cs.CL",
         "cs.AI",
-        "cs.LG",
-        "stat.ME"
+        "cs.LG"
       ],
       "sourceId": "arxiv-cs-cl",
       "sourceName": "arXiv cs.CL",
       "category": "papers",
-      "id": "2e10c80dc8ce58a1"
+      "id": "cb185b59b1eff571"
     },
     {
-      "title": "HOJO-ASR Technical Report",
-      "url": "https://arxiv.org/abs/2612.19049",
-      "summary": "Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent code-switching, and non-standard pronunciation. We present Hojo-ASR, a family of speech recognition models comprising Hojo-ASR-V1 for English-centric scenarios and HojoASR-Multi-V1 for multilingual scenarios covering 10 f…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "HojoAI Team",
+      "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.23090",
+      "summary": "Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts avoid regenerating prefixes and concentrate exploration near failures, but their allocation must account for learning progress across failure modes and the changing…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Hongyu Wang, Li Wang, Zhechen He, Haotian Zhou, Haoxuan Ma, Haoran Xu, Huiming Wang, Lei Lv, Feng Hong, Mengyu Zhou, Dexin Wang, Ruihui L…",
       "tags": [
-        "cs.CL",
-        "cs.SD",
-        "eess.AS"
+        "cs.CL"
       ],
       "sourceId": "arxiv-cs-cl",
       "sourceName": "arXiv cs.CL",
       "category": "papers",
-      "id": "c3154199999fb6ec"
+      "id": "4746092e5caca206"
     },
     {
-      "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
-      "url": "https://arxiv.org/abs/2612.19050",
-      "summary": "Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work densely sweeps that budget while reporting algorithmic and computational latency separately. Using a causal phone translator as a controlled probe, we sweep 21 lookahead budgets from 0 to 640 ms with every other fa…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Dipesh Tripathi",
-      "tags": [
-        "cs.CL",
-        "cs.SD",
-        "eess.AS"
-      ],
-      "sourceId": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL",
-      "category": "papers",
-      "id": "67a06c9498159999"
-    },
-    {
-      "title": "Source inversion: finding sources through internal language-model representations",
-      "url": "https://arxiv.org/abs/2612.19088",
-      "summary": "When language models are used to predict continuations of a provided prompt, there is no natural mechanism to reference their training data directly in a response. Previous studies found that models are often capable of regenerating text from pre-training data almost verbatim when given a partial prompt, supporting the view that substantial source-specific…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Zitao Song, Isaac Hubbard, Alaina Hogan, Marc A. Tunnell, Surya Appana, Zhiyao Xu, Sanchay Devnath, Eric Lee, Debsindhu Bhowmik, Ramakris…",
+      "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+      "url": "https://arxiv.org/abs/2612.23275",
+      "summary": "For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on demand. The scenario is critical because a simplification error can distort therapeutic meaning. We present a three-stage stud…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Eric Rudolph, Philipp Steigerwald, Jens Albrecht",
       "tags": [
         "cs.CL",
         "cs.AI"
@@ -307,35 +282,84 @@
       "sourceId": "arxiv-cs-cl",
       "sourceName": "arXiv cs.CL",
       "category": "papers",
-      "id": "ae83511bd5aa1371"
+      "id": "dd90e6ea6c77c230"
     },
     {
-      "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
-      "url": "https://arxiv.org/abs/2612.19103",
-      "summary": "TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlier than narrative consistency. Whether that order holds in Arabic is less clear: clitic attachment, gender agreement, and positional orthography make even the surface string costly to form, while 1-5…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Ruqiya Bin Safi",
+      "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+      "url": "https://arxiv.org/abs/2612.23283",
+      "summary": "Applying large language models (LLMs) to legal applications has significant social implications. While law is a domain that could significantly benefit from recent advances in LLMs, evaluating these systems remains an open challenge, at the core to which is measuring proficiency in legal reasoning, due to its inherent importance for legal tasks. In this pap…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Chu Fei Luo, Kevin Wang, Charles Zhu, Samuel Dahan, Xiaodan Zhu",
       "tags": [
         "cs.CL"
       ],
       "sourceId": "arxiv-cs-cl",
       "sourceName": "arXiv cs.CL",
       "category": "papers",
-      "id": "2dd12e99b19c363c"
+      "id": "02a03ea5b7fbeb6e"
     },
     {
-      "title": "Beyond Language Comprehension: Evaluating Linguistic and Literary Competence of Large Language Models in Punjabi Using UGC-NET Examinations",
-      "url": "https://arxiv.org/abs/2612.19185",
-      "summary": "Existing Indic benchmarks primarily evaluate language understanding and general knowledge, with limited attention to the literature and culture of individual languages. This study evaluated five large language models (LLMs) under closed-book conditions on 745 questions from five UGC-NET Punjabi examinations conducted between 2023 and 2026, using the officia…",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "author": "Gurpreet Singh Lehal",
+      "title": "Mind the Gap: A Diagnostic Study of Hybrid ICD Coding",
+      "url": "https://arxiv.org/abs/2612.23415",
+      "summary": "Automated International Classification of Diseases (ICD) coding balances precision on common codes with coverage of rare and unseen codes. Supervised discriminative classifiers perform well on frequent codes but cannot predict codes outside their training set, whereas large language model (LLM) pipelines can retrieve from a broader codebook but are more exp…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Zhisheng Sa, Leibo Liu, Sanja Lujic, Louisa Jorm, Oscar Perez-Concha",
       "tags": [
         "cs.CL"
       ],
       "sourceId": "arxiv-cs-cl",
       "sourceName": "arXiv cs.CL",
       "category": "papers",
-      "id": "6948fc58b9dda25a"
+      "id": "9cedfd156ba4f57b"
+    },
+    {
+      "title": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+      "url": "https://arxiv.org/abs/2612.23441",
+      "summary": "Reinforcement learning with verifiable rewards improves the mathematical reasoning of language models, but a reward that only checks whether the final answer is correct gives the model no reason to keep its reasoning short, even though longer reasoning costs more to run. A natural fix is to subtract a length penalty from the reward. In this work we study wh…",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "author": "Dhanashree Lele",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "sourceId": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL",
+      "category": "papers",
+      "id": "d47c114c95bb0ff6"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "b9e09e746230010f"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "e86aae62215a24bc"
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "4e15380ee7ce05b5"
     },
     {
       "title": "AI use is accelerating. So is the gap between companies.",
@@ -349,53 +373,37 @@
       "id": "297804c941d40c1c"
     },
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
       "author": "",
       "sourceId": "openai",
       "sourceName": "OpenAI",
       "category": "research",
-      "id": "974ad9b2839a5e5f"
+      "id": "4e8d7ac29fe69b03"
     },
     {
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "author": "amima",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "author": "Anika Ahluwalia",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
       "category": "research",
-      "id": "db0dc8bb8f489155",
-      "metrics": {
-        "points": 1609,
-        "comments": 1378
-      },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50895017"
+      "id": "a1bd67d3452098ef"
     },
     {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "author": "",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "author": "Google DeepMind Science team",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
       "category": "research",
-      "id": "062ab09e0119b326"
-    },
-    {
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "author": "",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "category": "research",
-      "id": "07658956d3a44794"
+      "id": "a97f5886210b8742"
     },
     {
       "title": "How scientists really use AI, according to new data",
@@ -431,26 +439,26 @@
       "id": "1da7d8d014844a5c"
     },
     {
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "summary": "",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
       "author": "",
-      "sourceId": "google-ai",
-      "sourceName": "Google AI",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
       "category": "research",
-      "id": "f2b8fd3b28cd3345"
+      "id": "f32437f6f03eec58"
     },
     {
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "author": "Tejas Mehta",
-      "sourceId": "google-ai",
-      "sourceName": "Google AI",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "summary": "",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
       "category": "research",
-      "id": "d84a02b6fe9592f3"
+      "id": "33f75fa8623c51b0"
     },
     {
       "title": "Easing power grid congestion",
@@ -475,37 +483,15 @@
       "id": "a66c1182f9780ed0"
     },
     {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "publishedAt": "2026-12-10T13:59:25.000Z",
-      "author": "",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "category": "research",
-      "id": "f3b98ebd5cc3efb0"
-    },
-    {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "summary": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
       "author": "",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
       "category": "research",
-      "id": "d8b919d25b6982d0"
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "summary": "",
-      "publishedAt": "2026-12-01T17:01:46.000Z",
-      "author": "",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "category": "research",
-      "id": "a65a484546ff728e"
+      "id": "470c3da240f30e89"
     },
     {
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -530,6 +516,17 @@
       "id": "a83e276b86e03943"
     },
     {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "summary": "",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "1e8315f87ebad291"
+    },
+    {
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
       "url": "https://huggingface.co/blog/phonon-small",
       "summary": "",
@@ -541,97 +538,92 @@
       "id": "b8d15c129b8995d5"
     },
     {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "summary": "",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "author": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "research",
-      "id": "3b891474f1ec041d"
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "summary": "",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "author": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "research",
-      "id": "5232e4b68b587092"
-    },
-    {
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
-      "summary": "Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a t…",
-      "publishedAt": "2026-12-14T23:52:55.000Z",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette",
+      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the p…",
+      "publishedAt": "2026-12-16T05:30:37.000Z",
       "author": "",
       "sourceId": "simon-willison",
       "sourceName": "Simon Willison",
       "category": "research",
-      "id": "46472ac689c155d9"
+      "id": "603302508d064f5e"
     },
     {
-      "title": "Quoting Sarah Drasner",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
-      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We…",
-      "publishedAt": "2026-12-14T23:01:10.000Z",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "summary": "Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-ag…",
+      "publishedAt": "2026-12-15T23:54:07.000Z",
       "author": "",
       "sourceId": "simon-willison",
       "sourceName": "Simon Willison",
       "category": "research",
-      "id": "23c056fae3147705"
+      "id": "846835537df51a80"
     },
     {
-      "title": "sqlite-utils 4.4",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
-      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
-      "publishedAt": "2026-12-14T22:41:58.000Z",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+      "publishedAt": "2026-12-15T22:58:14.000Z",
       "author": "",
       "sourceId": "simon-willison",
       "sourceName": "Simon Willison",
       "category": "research",
-      "id": "a40257016a325c78"
+      "id": "a7a8d60a7c5cf62b"
     },
     {
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-      "summary": "Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the sy…",
-      "publishedAt": "2026-12-13T23:45:15.000Z",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+      "publishedAt": "2026-12-15T22:50:58.000Z",
       "author": "",
       "sourceId": "simon-willison",
       "sourceName": "Simon Willison",
       "category": "research",
-      "id": "c080168af4311589"
+      "id": "1cf0eb372d8cb6e0"
     },
     {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT i…",
-      "publishedAt": "2026-12-13T22:16:51.000Z",
-      "author": "bigwheels",
-      "sourceId": "simon-willison",
-      "sourceName": "Simon Willison",
-      "category": "research",
-      "id": "36f69b9bba569b80",
-      "metrics": {
-        "points": 824,
-        "comments": 391
-      },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50899404"
-    },
-    {
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
-      "summary": "This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full docume…",
-      "publishedAt": "2026-12-12T23:54:53.000Z",
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+      "publishedAt": "2026-12-15T22:27:05.000Z",
       "author": "",
       "sourceId": "simon-willison",
       "sourceName": "Simon Willison",
       "category": "research",
-      "id": "115ec7a0cef8ca4e"
+      "id": "c4885579cb69c9c4"
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to opt…",
+      "publishedAt": "2026-12-15T15:58:40.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "8ebac720af303d8a"
+    },
+    {
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+      "summary": "In October 2011, DARPA offered $50,000 to anyone who could answer a few questions about five shredded handwritten documents. Nearly 9,000 teams signed up for the Shredder Challenge . They got scans of over 10,000 pieces . It took 33 days for one team to solve all five puzzles. The winning team was, wonderfully, All Your Shreds Are Belong to U.S. Their software proposed matches and humans verified them. Writing the code and putting the pieces together took nearly 600 person-hours . Fifteen years…",
+      "publishedAt": "2026-12-16T05:10:37.000Z",
+      "author": "swyx .ai",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "category": "research",
+      "id": "f37ec12bed0b7396"
+    },
+    {
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin , a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw) , cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the w…",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "author": "Latent.Space",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "category": "research",
+      "id": "cc41896e390f7538"
     },
     {
       "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
@@ -654,28 +646,6 @@
       "sourceName": "Latent Space",
       "category": "research",
       "id": "4f1ed4e7db7bfd1e"
-    },
-    {
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-      "summary": "Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wednesday . It’s on page 2, under uploader . An individual uploading a covered model would have to show government ID. To download it, you’d give the platform your name, country, affiliation, verified email and phone number, plus payment information if applicable. Pulling the weights from the command line counts . The mos…",
-      "publishedAt": "2026-12-12T01:57:00.000Z",
-      "author": "swyx .ai",
-      "sourceId": "latent-space",
-      "sourceName": "Latent Space",
-      "category": "research",
-      "id": "240177be74fdc221"
-    },
-    {
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "url": "https://latent.space/p/lovable",
-      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian Hedin how his team picks a winner. For someone building a business on Lovable, the test might be whether a customer actually pays. That takes a little longer than running TypeScript. One problem Fabian’s team could test immediately was how much memory each preview used. An e…",
-      "publishedAt": "2026-12-10T21:51:50.000Z",
-      "author": "Latent.Space",
-      "sourceId": "latent-space",
-      "sourceName": "Latent Space",
-      "category": "research",
-      "id": "9e23a0f69ef60fff"
     },
     {
       "title": "Can you trust Hugging Face downloads as a metric of success?",
@@ -799,59 +769,70 @@
       "id": "1cf877af39346917"
     },
     {
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]",
-      "publishedAt": "2026-12-15T16:30:00.000Z",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+      "publishedAt": "2026-12-15T21:45:14.000Z",
+      "author": "Stevie Bonifield",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "d61874cec5e1b99f"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
+      "publishedAt": "2026-12-15T21:09:49.000Z",
       "author": "Emma Roth",
       "sourceId": "the-verge-ai",
       "sourceName": "The Verge AI",
       "category": "research",
-      "id": "9edcb407240201e9"
+      "id": "6a422d4cf6b38933"
     },
     {
-      "title": "Public’s new trading platform is built around AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
-      "publishedAt": "2026-12-15T16:03:16.000Z",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
+      "publishedAt": "2026-12-15T19:00:00.000Z",
       "author": "Emma Roth",
       "sourceId": "the-verge-ai",
       "sourceName": "The Verge AI",
       "category": "research",
-      "id": "192773d54e12ddfd"
+      "id": "d0f3fd9927752727"
     },
     {
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "author": "Charles Pulliam-Moore",
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+      "publishedAt": "2026-12-15T18:46:25.000Z",
+      "author": "Jay Peters",
       "sourceId": "the-verge-ai",
       "sourceName": "The Verge AI",
       "category": "research",
-      "id": "22a7cd775a2242f5"
+      "id": "2e365797b72154b3"
     },
     {
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
-      "publishedAt": "2026-12-15T11:30:59.000Z",
-      "author": "Jess Weatherbed",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]",
+      "publishedAt": "2026-12-15T18:12:17.000Z",
+      "author": "Stevie Bonifield",
       "sourceId": "the-verge-ai",
       "sourceName": "The Verge AI",
       "category": "research",
-      "id": "0cf6caa31424009f"
+      "id": "ba9dc68fc2de4b77"
     },
     {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-      "publishedAt": "2026-12-14T19:00:00.000Z",
-      "author": "Emma Roth",
-      "sourceId": "the-verge-ai",
-      "sourceName": "The Verge AI",
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry",
+      "summary": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "author": "Phillip Singh",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Developer",
       "category": "research",
-      "id": "3a679e817f1077d9"
+      "id": "7d8cfcbe7be17356"
     },
     {
       "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
@@ -885,17 +866,6 @@
       "sourceName": "NVIDIA Developer",
       "category": "research",
       "id": "c9a6d2ed2a6eb64e"
-    },
-    {
-      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
-      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
-      "summary": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
-      "publishedAt": "2026-12-11T22:35:56.000Z",
-      "author": "Ruchika Kharwar",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Developer",
-      "category": "research",
-      "id": "cfa0ae296747d571"
     },
     {
       "title": "BAIR at CDC 2026",
@@ -937,8 +907,8 @@
       "publishedAt": "",
       "metrics": {
         "language": "Python",
-        "stars": "15,343",
-        "starsToday": "1,689"
+        "stars": "17,049",
+        "starsToday": "1,685"
       },
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending",
@@ -952,8 +922,8 @@
       "publishedAt": "",
       "metrics": {
         "language": "TypeScript",
-        "stars": "106,242",
-        "starsToday": "3,188"
+        "stars": "107,685",
+        "starsToday": "3,193"
       },
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending",
@@ -967,8 +937,8 @@
       "publishedAt": "",
       "metrics": {
         "language": "Python",
-        "stars": "272,806",
-        "starsToday": "671"
+        "stars": "273,325",
+        "starsToday": "672"
       },
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending",
@@ -982,8 +952,8 @@
       "publishedAt": "",
       "metrics": {
         "language": "Rust",
-        "stars": "13,710",
-        "starsToday": "1,215"
+        "stars": "14,406",
+        "starsToday": "1,216"
       },
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending",
@@ -997,8 +967,8 @@
       "publishedAt": "",
       "metrics": {
         "language": "TypeScript",
-        "stars": "17,140",
-        "starsToday": "2,655"
+        "stars": "18,168",
+        "starsToday": "2,654"
       },
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending",
@@ -1012,8 +982,8 @@
       "publishedAt": "",
       "metrics": {
         "language": "Shell",
-        "stars": "338,326",
-        "starsToday": "589"
+        "stars": "338,874",
+        "starsToday": "588"
       },
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending",
@@ -1027,8 +997,8 @@
       "publishedAt": "",
       "metrics": {
         "language": "JavaScript",
-        "stars": "40,981",
-        "starsToday": "970"
+        "stars": "41,525",
+        "starsToday": "968"
       },
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending",
@@ -1042,8 +1012,8 @@
       "publishedAt": "",
       "metrics": {
         "language": "Python",
-        "stars": "49,374",
-        "starsToday": "109"
+        "stars": "49,617",
+        "starsToday": "76"
       },
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending",
@@ -1057,8 +1027,8 @@
       "publishedAt": "",
       "metrics": {
         "language": "Shell",
-        "stars": "347,993",
-        "starsToday": "904"
+        "stars": "348,879",
+        "starsToday": "953"
       },
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending",
@@ -1072,8 +1042,8 @@
       "publishedAt": "",
       "metrics": {
         "language": "Rust",
-        "stars": "1,645",
-        "starsToday": "616"
+        "stars": "2,182",
+        "starsToday": "621"
       },
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending",
@@ -1125,6 +1095,38 @@
       "id": "16554cb7e0fe292a"
     },
     {
+      "title": "Fiat EV for €9990",
+      "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+      "summary": "",
+      "publishedAt": "2026-12-16T09:57:20.000Z",
+      "author": "tosh",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50917218",
+      "metrics": {
+        "points": 17,
+        "comments": 6
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "922b5a475acb4e04"
+    },
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "summary": "",
+      "publishedAt": "2026-12-16T00:26:59.000Z",
+      "author": "zdw",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50912948",
+      "metrics": {
+        "points": 694,
+        "comments": 174
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "83dba6e835ce87b0"
+    },
+    {
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
       "summary": "",
@@ -1132,8 +1134,8 @@
       "author": "edent",
       "discussionUrl": "https://news.ycombinator.com/item?id=50906571",
       "metrics": {
-        "points": 363,
-        "comments": 113
+        "points": 2197,
+        "comments": 1094
       },
       "sourceId": "hackernews",
       "sourceName": "Hacker News",
@@ -1141,522 +1143,522 @@
       "id": "924706e51d050e78"
     },
     {
-      "title": "Amazon is stealing your voice",
-      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
       "summary": "",
-      "publishedAt": "2026-12-15T16:28:08.000Z",
-      "author": "edbltn",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50906896",
+      "publishedAt": "2026-12-16T03:26:39.000Z",
+      "author": "notfried",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
       "metrics": {
-        "points": 53,
-        "comments": 16
+        "points": 231,
+        "comments": 152
       },
       "sourceId": "hackernews",
       "sourceName": "Hacker News",
       "category": "community",
-      "id": "d9beaad94c9eedb9"
+      "id": "54c34293906ccea5"
     },
     {
-      "title": "Principles of Loop Engineering",
-      "url": "https://jonathannen.com/principles-of-loop-engineering",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0",
       "summary": "",
-      "publishedAt": "2026-12-15T11:35:41.000Z",
-      "author": "goatley",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50903585",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
+      "author": "aghuang",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50909348",
       "metrics": {
-        "points": 364,
-        "comments": 237
+        "points": 877,
+        "comments": 313
       },
       "sourceId": "hackernews",
       "sourceName": "Hacker News",
       "category": "community",
-      "id": "f06994123d4382f1"
+      "id": "f3f6dc27be455fcb"
     },
     {
-      "title": "Perplexity: The Browser in the Agent API",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
       "summary": "",
-      "publishedAt": "2026-12-15T15:13:59.000Z",
-      "author": "gmays",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50905922",
+      "publishedAt": "2026-12-13T07:04:43.000Z",
+      "author": "vismit2000",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50873515",
       "metrics": {
-        "points": 49,
-        "comments": 23
-      },
-      "sourceId": "hackernews",
-      "sourceName": "Hacker News",
-      "category": "community",
-      "id": "fa7c3af4218f465a"
-    },
-    {
-      "title": "This Weight Does Not Spark Joy",
-      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy",
-      "summary": "",
-      "publishedAt": "2026-12-15T14:54:02.000Z",
-      "author": "hasheddan",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50905672",
-      "metrics": {
-        "points": 40,
+        "points": 24,
         "comments": 3
       },
       "sourceId": "hackernews",
       "sourceName": "Hacker News",
       "category": "community",
-      "id": "81239310dce4138f"
+      "id": "45c5abe0307c3949"
     },
     {
-      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
-      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
       "summary": "",
-      "publishedAt": "2026-12-13T01:53:21.000Z",
-      "author": "bookofjoe",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50872035",
+      "publishedAt": "2026-12-15T20:48:44.000Z",
+      "author": "sklargh",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50910525",
       "metrics": {
-        "points": 37,
-        "comments": 23
+        "points": 372,
+        "comments": 106
       },
       "sourceId": "hackernews",
       "sourceName": "Hacker News",
       "category": "community",
-      "id": "38d6c7025bbfcfce"
+      "id": "6f062be56844816d"
     },
     {
-      "title": "Polish Diacritics: How To?",
-      "url": "https://www.twardoch.com/download/polishhowto/index.html",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
       "summary": "",
-      "publishedAt": "2026-12-14T09:21:01.000Z",
-      "author": "pndy",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50887502",
+      "publishedAt": "2026-12-15T22:07:20.000Z",
+      "author": "ravenical",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
       "metrics": {
-        "points": 94,
-        "comments": 55
+        "points": 432,
+        "comments": 125
       },
       "sourceId": "hackernews",
       "sourceName": "Hacker News",
       "category": "community",
-      "id": "d4d5f717d437d792"
+      "id": "c876e3b0ceac1fe4"
     },
     {
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
       "summary": "",
-      "publishedAt": "2026-12-15T15:26:14.000Z",
-      "author": "akapadia4",
-      "discussionUrl": "",
-      "metrics": {
-        "points": 105,
-        "comments": 118
-      },
-      "sourceId": "hackernews",
-      "sourceName": "Hacker News",
-      "category": "community",
-      "id": "c72ae576085516fb"
-    },
-    {
-      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-      "summary": "",
-      "publishedAt": "2026-12-12T21:46:23.000Z",
-      "author": "1659447091",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50870037",
+      "publishedAt": "2026-12-16T03:48:24.000Z",
+      "author": "vedanshbhartia",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50914594",
       "metrics": {
         "points": 110,
-        "comments": 35
+        "comments": 33
       },
       "sourceId": "hackernews",
       "sourceName": "Hacker News",
       "category": "community",
-      "id": "e64e3a1e63c83818"
+      "id": "97fdc042ff4f4804"
     },
     {
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
       "summary": "",
-      "publishedAt": "2026-12-15T15:31:05.000Z",
-      "author": "ksec",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50906148",
+      "publishedAt": "2026-12-16T04:54:00.000Z",
+      "author": "SLHamlet",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50915069",
       "metrics": {
-        "points": 15,
-        "comments": 0
+        "points": 347,
+        "comments": 256
       },
       "sourceId": "hackernews",
       "sourceName": "Hacker News",
       "category": "community",
-      "id": "aa7f32cd1dfc7f22"
+      "id": "1339d007df05eab4"
     },
     {
-      "title": "2万+大学生涌入CANN开源社区搞开发",
-      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775",
       "summary": "",
-      "publishedAt": "2026-12-14T08:29:25.000Z",
-      "author": "闻乐",
+      "publishedAt": "2026-12-16T09:09:48.000Z",
+      "author": "nephihaha",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50916849",
+      "metrics": {
+        "points": 37,
+        "comments": 15
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "9a5e5c6d386d8a66"
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+      "summary": "",
+      "publishedAt": "2026-12-16T01:42:12.000Z",
+      "author": "fzliu",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
+      "metrics": {
+        "points": 136,
+        "comments": 66
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "b15104217f6b82aa"
+    },
+    {
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "summary": "商汤SenseNova 6.9 Flash",
+      "publishedAt": "2026-12-15T13:06:02.000Z",
+      "author": "十三",
       "sourceId": "qbitai",
       "sourceName": "量子位",
       "category": "cn",
-      "id": "57bb5efe9c294fd5"
+      "id": "3a36db7f77e04a45"
     },
     {
-      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-      "url": "https://www.qbitai.com/2026/12/517224.html",
-      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-      "publishedAt": "2026-12-14T07:38:20.000Z",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "publishedAt": "2026-12-15T11:05:05.000Z",
+      "author": "田, 晏林",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "c4fb5a12a1f659e7"
+    },
+    {
+      "title": "国产超节点，“旗舰”来了！",
+      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "summary": "",
+      "publishedAt": "2026-12-15T10:59:50.000Z",
+      "author": "思邈",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "e32fe1162a6b1972"
+    },
+    {
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+      "publishedAt": "2026-12-15T09:41:45.000Z",
       "author": "量子位的朋友们",
       "sourceId": "qbitai",
       "sourceName": "量子位",
       "category": "cn",
-      "id": "1c40814804f9db5d"
+      "id": "df1b00354f1aa3d6"
     },
     {
-      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
-      "url": "https://www.qbitai.com/2026/12/517194.html",
-      "summary": "“智效比”是模型落地的关键",
-      "publishedAt": "2026-12-14T07:28:29.000Z",
-      "author": "一水",
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "summary": "",
+      "publishedAt": "2026-12-15T08:49:21.000Z",
+      "author": "林, 方舟",
       "sourceId": "qbitai",
       "sourceName": "量子位",
       "category": "cn",
-      "id": "8d35234d3e7de0fe"
+      "id": "cea4b1fe6bbb3c71"
     },
     {
-      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
-      "url": "https://www.qbitai.com/2026/12/517193.html",
-      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
-      "publishedAt": "2026-12-14T07:27:50.000Z",
+      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+      "url": "https://www.qbitai.com/2026/12/517336.html",
+      "summary": "",
+      "publishedAt": "2026-12-15T08:30:13.000Z",
       "author": "量子位的朋友们",
       "sourceId": "qbitai",
       "sourceName": "量子位",
       "category": "cn",
-      "id": "cde3c138d5cf98fa"
+      "id": "80a6d508daa05612"
     },
     {
-      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-      "url": "https://www.qbitai.com/2026/12/517161.html",
-      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
-      "publishedAt": "2026-12-14T07:20:58.000Z",
+      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+      "url": "https://www.qbitai.com/2026/12/517316.html",
+      "summary": "",
+      "publishedAt": "2026-12-15T07:36:40.000Z",
+      "author": "思邈",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "ce49a6fe63ac31ed"
+    },
+    {
+      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+      "url": "https://www.qbitai.com/2026/12/517305.html",
+      "summary": "给出AI走出手机的新方向",
+      "publishedAt": "2026-12-15T05:58:57.000Z",
       "author": "量子位的朋友们",
       "sourceId": "qbitai",
       "sourceName": "量子位",
       "category": "cn",
-      "id": "83d78cc5efb920d4"
+      "id": "a15dcc7e4e052c8f"
     },
     {
-      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/517135.html",
-      "summary": "Infra要从GPU Maxxing转向Token Maxxing",
-      "publishedAt": "2026-12-14T07:10:12.000Z",
-      "author": "henry",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
+      "title": "冰雪大世界开园！海尔大暖通第4年提供AI采暖方案",
+      "url": "https://www.leiphone.com/category/industrynews/g1T1u6Bapu5sA6Dc.html",
+      "summary": "12月16日，第二十八届哈尔滨冰雪大世界正式开园。在满园的冰雕雪景中，海尔大暖通打造的“温暖方舟”同步亮相。这是海尔大暖通连续第4年为冰雪大世界提供采暖保障，也是其家商全场景AI方案在极寒环境下的一次集中展示。 海尔大暖通整合五大板块，形成“C端持续突破与B端开辟新增量”双轮驱动。C端依托整合提效持续突破，家用空调份额持续增长；B端商用磁悬浮全球8连冠，开辟数据中心新赛道并加速全球落地。C端稳底盘，B端拓增量，海尔大暖通正全面重塑海尔智家的增长逻辑。此次“温暖方舟”不仅带来了无惧极寒的AI采暖方案，更把覆盖家用、商用的全场景空气与用水方案搬进园区，让游客在冰天雪地里直观体验从居家到商业空间的“冷暖风水智”能力。 无惧极寒，AI采暖方案打造“恒温方舟” 从室外逼近零下三十度的冰雪园区推门走进“温暖方舟”，不少游客的第一反应是眼镜片瞬间起雾，紧接着摘下帽子、围巾。有人蹲下身摸了摸地面，暖意从脚底透上来；有人抬头看舱内温度显示，室内稳定在二十多度。这种“室外冰天雪地、室内温暖如春”的反差，成为温暖方舟里最直观的体验。 支撑这份暖意的，是海尔骄阳Plus热泵冷暖机。过去，老房子供暖不均、火炕…",
+      "publishedAt": "2026-12-16T07:00:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
       "category": "cn",
-      "id": "a6c62442500dd6f8"
+      "id": "6ad0a5eb41ad0b10"
     },
     {
-      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
-      "url": "https://www.qbitai.com/2026/12/517110.html",
+      "title": "支付宝就业服务覆盖1.8亿用户，AI助力就业近1500万人次",
+      "url": "https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html",
+      "summary": "从劳动者精准求职到企业高效用工，AI正加速渗透就业服务全链条。继外滩大会提出用AI助力3000万人次找到好工作之后，支付宝持续推进就业服务的AI化升级。12月16日，支付宝就业服务披露最新进展：已服务1.8亿用户，平台订阅用户超过1亿；AI智能体“晓叶”促就业人次增长至近1500万，蓝领岗位供给同比增长44%，同时帮助企业客户的人工招聘成本最高降低90%。 随着灵活就业规模扩大、企业用工需求日趋复杂，传统就业服务模式也面临新的挑战。艾瑞咨询《智能用工时代的AI破局之道》报告指出，就业服务AI化正由单点工具应用走向全流程协同，具备AI能力整合、业务流程贯通和规模化交付能力的平台，将成为就业服务数智化发展的重要支撑。 围绕就业服务的数智化转型需求，今年9月，支付宝上线“晓叶”AI开放平台，开放AI投递、AI跟进、AI面试、AI核验、AI用工、AI培训六大能力，以及38项数字化原子能力。企业和机构可根据自身业务需求，灵活调用、组合编排相关能力，搭建数字化招聘用工解决方案。 据支付宝“晓叶”方面透露，其AI跟进、AI面试、AI培训的核心能力，已在不同行业的实际业务场景中应用落地。面对大批量招…",
+      "publishedAt": "2026-12-16T06:57:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "e61c90232a0b1a1d"
+    },
+    {
+      "title": "碳硅道统｜全维推演（19）盐水阿秒干涉：从哲学思辨到实证边界——液相阿秒与碳硅协同研究纲领的构建",
+      "url": "https://www.leiphone.com/category/industrynews/RLkwn5bXYH1P5pjo.html",
+      "summary": "《全民AI深挖计划188集》 承接本系列第18篇《有生于无：有限智能的显化-背景元认知与文明-碳硅共生》 我们看待事物，往往只盯住直观显现的现象，却容易忽略支撑现象发生的大量隐性背景条件。第18篇提出的“有生于无”，正是对这一认知局限的反思：我们所见的显化结果，依托于未必能被仪器完整捕捉的背景网络。哲学思辨不能替代实证检验，本文以苏黎世联邦理工Hans Jakob Wörner课题组（第一作者Angana Mondal）发表于《Nature》的液相阿秒干涉研究为锚点，将抽象思考落地，审视这项前沿测量工作，以及由此衍生的“碳硅协同”构想。 论文出处：Mondal A. et al., Attosecond interferometry of electron recollision in solutions, Nature, 2026-12-09，DOI：10.1038/s41586-026-11387-6 2026年12月9日，上述研究正式发表。研究采用厚度约1微米的平坦液体微射流，对纯水、乙醇及氯化钠水溶液开展液相阿秒干涉测量。重要前提：实验仅为简单盐溶液模型体系，并非活细胞，更不…",
+      "publishedAt": "2026-12-16T06:03:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "bcc925db840e4eb7"
+    },
+    {
+      "title": "太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机",
+      "url": "https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html",
+      "summary": "要闻提示 1.深圳某公司宣布全面转型AI：全员协商解除劳动关系！网友：太激进了 2.苹果Apple智能中国上线，CEO特努斯回应：很高兴把首批核心功能带给中国用户 3.充电宝登机新规征求意见：明年仅有3C认证或不能登机 4.红果短剧试推“付费免广告”：优惠价1.9元1天 5.DeepSeek近15天内5次故障，网友：能不能支棱起来 6.宇树科技：拟使用不超35亿元闲置募集资金进行现金管理 7.存储涨价波及手持云台！影石Luna系列正式涨价，最高上涨200元 8.曝英伟达罕见允许亚马逊采购 AI 芯片推迟一年付款，允许 Meta 公司推迟 90 天付款 今日头条 深圳某公司宣布全面转型AI：全员协商解除劳动关系！网友：太激进了 12月15日消息，据媒体报道，深圳某知名网赚游戏业务公司向全体员工发布内部公开信，宣布国内业务全面转型 AI，原有产品、研发体系及团队组织方式都将迎来重大调整。 根据内部信，公司计划将现有全部产品，包括历史产品、开发中产品及正在运营的产品，统一纳入新的业务体系。与此同时，原有开发计划和排期将暂缓，所有业务将由重新组建的 AI 团队接手。 人员调整方面，此次重组面…",
+      "publishedAt": "2026-12-16T05:57:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "e799bf2aa14a42e6"
+    },
+    {
+      "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
+      "url": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
+      "summary": "大厂抢订的数百万张合规卡，暂停出货 据业内人士透露，国内互联网大厂原计划采购英伟达某款合规卡，数量在300万至800万张之间。大厂采购这批卡，既有满足自身算力需求的考虑，也可能利用优先拿货优势，将部分卡加价转售。 另有业内人士表示，大厂真正用于推理业务的主要是另一款72GB专业卡，此前至少有3家互联网大厂计划采购。 不过，业内人士了解到，早在一个月前，这两款卡就已传出非正式停货的消息。 国产AI芯片先进产能缺口或达160万颗，两头部公司占据过半产能 随着越来越多的国产AI芯片公司转向国产先进制程，如何争取到足够的产能，已成为不少芯片公司面临的一大难题。 目前，国内先进制程产能仍存在巨大缺口。据供应链行业人士透露， 某头部晶圆厂N+2（等效7nm）产线是国内目前唯一能够规模化量产AI芯片的先进制程产线， 全年预计产出约260万颗芯片。然而，国产AI芯片总需求约为420万颗，供需之间仍有约160万颗的缺口。 产能分配同样高度紧张。上述人士透露，某国内大厂占据N+2产能的43%，另一AI芯片厂商获得9%—11%，其他芯片厂商则只能在剩余产能中争夺有限份额。 同行被大厂收购，AI Infra…",
+      "publishedAt": "2026-12-16T03:58:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "982b7504acc42b2c"
+    },
+    {
+      "title": "瞄准韩国市场，晶泰科技与韩国头部制药企业JW达成五年战略合作",
+      "url": "https://www.leiphone.com/category/aihealth/x3TWlAFFN70CeDD6.html",
+      "summary": "雷峰网12月16日消息，晶泰科技宣布与韩国知名制药集团控股平台JW Holdings达成五年战略合作。双方将携手推进晶泰科技AI驱动的自主实验室平台在韩国市场的本地化推广与商业化应用，覆盖生物医药、化工材料等多元研发场景。 根据合作协议，JW Holdings将作为晶泰科技在韩国的本地化商业合作伙伴，依托其在韩国市场的产业资源与客户网络，推动晶泰科技自主合成实验室系统及相关AI制药服务的市场拓展与商业化应用。 JW Holdings是韩国JW集团的控股公司。JW集团创立于1945年，是韩国历史悠久的制药企业集团之一，长期深耕医药研发与生产，在药物研发、制剂开发及产业化方面积累了丰富经验。 经过数十年的发展，JW已建立涵盖药物研发、原料药与制剂生产、生命科学及医疗器械等领域的业务体系，旗下拥有JW Pharmaceutical、JW Life Science、JW Shinyak及JW Medical等多家企业。 本次合作标志着晶泰科技AI自主实验室平台在韩国市场实现进一步突破，业务模式由单点项目合作迈向区域市场规模化商业推广。从市场空间来看，JW初步测算，韩国自动化化学与智能实验室的…",
+      "publishedAt": "2026-12-16T03:36:00.000Z",
+      "author": "",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "category": "cn",
+      "id": "09cedd2c05a74b20"
+    },
+    {
+      "title": "美国卫星市场面临发射危机",
+      "url": "https://www.solidot.org/story?sid=86184",
+      "summary": "发射能力曾被视为一个已解决的问题，但美国正面临着日益严重的发射危机。原因是最大的火箭发射提供商 SpaceX 准备淘汰其主力发射火箭 Falcon 9，全面转向下一代火箭 Starship。SpaceX 已经停止销售 2028 年之后的 Falcon 9 商业发射服务，而 Starship 还没有完成测试，尚未开始提供商业发射服务。目前美国有大量积压的卫星等待发射，而没有一家商业发射服务提供商能填补 SpaceX 留下的空白。如果新火箭研发进度滞后，那么发射危机可能会持续更长时间。已有观察人士建议美国政府应将 SpaceX 收归国有，或者至少将其 Falcon 9 业务收归国有。",
+      "publishedAt": "2026-12-16T09:48:48.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "dd2d02b623babf86"
+    },
+    {
+      "title": "为追赶 AI 竞争对手 Meta 大规模拆书扫描",
+      "url": "https://www.solidot.org/story?sid=86183",
+      "summary": "根据最新的法庭诉讼文件，在 Anthropic 和亚马逊等公司之后，Meta 正在采用购买实体书，拆开书脊、扫描书页，以增加其 AI 数据集。此前美国法庭裁决，这种收集数据集的做法属于“合理使用”。使用影子图书馆的盗版电子书库则被认为存在法律风险，因此 Meta 公司正从盗版书数据转向购买实体书收集训练数据。为加快扫描实体书 Meta 启动了 Project Vellum 项目。它原计划在 10 月前完成 100 万册书籍的扫描，并力争在 10 月底前扫描 300 万册图书。",
+      "publishedAt": "2026-12-16T09:27:39.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "80b25c8b22e04255"
+    },
+    {
+      "title": "香港日语测试 40 人疑因集体作弊被取消考试资格",
+      "url": "https://www.solidot.org/story?sid=86182",
+      "summary": "负责在香港举行日本语能力测试（JLPT）的香港日本语教育研究会 15 日发布消息称，已取消在本月 6 日考试中违规使用接收设备（耳机）或使用嫌疑较大的 40 名考生的应试资格。JLPT是外国人取得日本的在留资格和在日就业的必要条件。6 日的考试中发生疑似利用微型耳机从外部接收答案信息的集体作弊情况。小红书上曾发现有商家兜售 JLPT 作弊服务，包括微型耳机在内，整套售价为 3 万元人民币。该研究会还取消了另外 6 名考生的应试资格——4 人在考试期间使用手机，另外 2 人不遵从监考人员指示。",
+      "publishedAt": "2026-12-16T07:43:56.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "1d777ce9cb4548f2"
+    },
+    {
+      "title": "研究证实有健康的胖子",
+      "url": "https://www.solidot.org/story?sid=86181",
+      "summary": "长期以来，判断一个人是否肥胖，最常用的是身体质量指数（BMI），即体重除以身高的平方。这个指标方便直观，但无法区分多出来的是脂肪还是肌肉，也不能说明脂肪是否已损害身体健康。《柳叶刀-糖尿病与内分泌学》临床肥胖诊断标准委员会在 2025 年发表一项报告，提出一个新的肥胖诊断框架：先通过 BMI、腰围、腰高比等指标确认体脂是否过多，再评估脂肪是否造成器官功能损害，以此重新定义“临床肥胖”。研究人员通过对全球超过 84 万个样本的量化分析，验证了上述新框架的科学性和适用性。在新框架下，科学家分析发现，肥胖人群中约有 1/4-1/3 属于临床肥胖——体脂过多已经造成可测量的器官功能损害。而其余多数人虽然体脂过多，但还没有达到临床肥胖的诊断条件，即处于临床前肥胖阶段。研究进一步显示，临床肥胖者的死亡风险比不肥胖和没有器官功能损害者高出 69%；而临床前肥胖人群的死亡风险仅上升 19%，远低于临床肥胖组。",
+      "publishedAt": "2026-12-16T07:37:12.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "b638b95d02384ce3"
+    },
+    {
+      "title": "好莱坞电影中被杀死次数最多的人艾尔·梁去世，享年 74 岁",
+      "url": "https://www.solidot.org/story?sid=86180",
+      "summary": "美国演员、武术家和特技演员艾伯特·梁(Al Leong)于 12 月 10 日因中风并发症去世，享年 74 岁。梁以武术身手、蓄长卷发及醒目的傅满洲式胡须为人熟知。尽管很少在荧幕上开口，但作为 80、90 年代好莱坞动作大片中的常客，他逐渐成为影迷喜爱的邪典人物。他所饰演的角色多为被好莱坞巨星击败的反派手下或恐怖分子。他曾与梅尔吉布森、布鲁斯威利斯、施瓦辛格、道恩强森、基努里维斯等好莱坞明星合作过。根据 IMDb 的记录，他出演的作品超过 75 部。由于不断饰演下场凄惨的反派角色，他获得了一个绰号——“好莱坞被杀次数最多的人”。最值得一提的是，他在 1988 年的《虎胆龙威》中即兴发挥，在准备打斗时他突然停下来从柜台后拿了一块糖果。",
+      "publishedAt": "2026-12-16T07:31:39.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "470826849c12fa73"
+    },
+    {
+      "title": "趋势科技成为正在进行的 IIS 漏洞攻击的受害者",
+      "url": "https://www.solidot.org/story?sid=86179",
+      "summary": "安全公司也成为了正在进行的 IIS 漏洞攻击的受害者。在微软上周释出补丁修复名为 NemesIIS 的 Microsoft IIS 高危漏洞之后，黑客组织就开始利用自动化工具攻击未及时打上补丁的 IIS 服务器。而安全公司趋势科技的 IIS 服务器在这一波攻击中遭到入侵，导致用户信息泄露。趋势科技日本公司周二发表声明，一台面向日本市场的资源服务器遭到入侵，逾 5 万项资产可能受到影响。泄露的数据涉及公司的合作伙伴门户，具体包括姓名、公司名称、电子邮件地址、用户名以及合作伙伴门户的登录密码。合作伙伴门户旨在为业务合作伙伴提供销售工具、培训资源、许可信息以及潜在客户开发活动等。趋势科技表示已重置所有受影响的密码，尚未发现任何利用泄露信息进行未经授权登录行为。趋势科技建议客户修改重复使用的密码。",
+      "publishedAt": "2026-12-16T06:28:20.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "6e584860caa6ffe7"
+    },
+    {
+      "title": "Windows 将只支持 UEFI 固件不再支持旧的 BIOS",
+      "url": "https://www.solidot.org/story?sid=86178",
+      "summary": "微软官方博客宣布，从 2027 年 1 月起 Windows Insider Preview 版本将只支持 UEFI 固件不再支持旧的 BIOS 固件。使用 BIOS 固件——其中包括第一代 Hyper-V 虚拟机——设备将不会收到新版本的推送，而新版本也将无法在这些设备上启动。微软此前已声明将停止支持 BIOS，Windows Server 2028 也将不支持 BIOS。从 BIOS 到 UEFI 的过渡已经持续了二十多年，微软现在认为完全停止支持 BIOS 的时机已经成熟。",
+      "publishedAt": "2026-12-16T06:07:34.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "7906a224b5a85334"
+    },
+    {
+      "title": "死亡星系周围仍然有大量气体",
+      "url": "https://www.solidot.org/story?sid=86177",
+      "summary": "天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA）的观测显示，这个星系附近仍有充足的造星原料，就像一间堆满柴火的房间，火却已经熄灭了。既然还有原料，为什么造不出新恒星？恒星要诞生，气体得先在重力作用下聚集，变得足够稠密。但 ALMA 发现，大部分气体都散布在星系外围一片巨大的气体云中。从星系中心算起，这片气体云向外延伸的距离约为恒星分布范围的 40 倍。观测还显示，部分气体似乎正向外流动，韦伯太空望远镜先前也看到一样的迹象。研究团队认为，星系中心的超大质量黑洞可能在活跃时把大量气体推向外围，使星系内一时缺少能形成新恒星的原料。",
+      "publishedAt": "2026-12-15T16:50:22.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "ce6953767e0cbb2d"
+    },
+    {
+      "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+      "url": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26",
       "summary": "",
-      "publishedAt": "2026-12-14T06:40:07.000Z",
-      "author": "Jay",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "category": "cn",
-      "id": "5efccb6f1fa2dc56"
-    },
-    {
-      "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
-      "url": "https://www.qbitai.com/2026/12/517059.html",
-      "summary": "新车国内直接挂“尊界”标",
-      "publishedAt": "2026-12-14T06:10:51.000Z",
-      "author": "杰西卡",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "category": "cn",
-      "id": "31e91c9af6fc36b7"
-    },
-    {
-      "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
-      "url": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
-      "summary": "近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”。 ▲12月14日，美团上线旗下AI浏览器Tabbit 2.0版本（资料图） 打通本机与网页协同：AI可本地干活并生成应用 用AI整理数 GB的音视频或大体积资料时，传统云端工具要求先上传再排队处理，既受网络带宽限制，也容易引发本地资料外传的顾虑。为从源头解决这一痛点，页问（Tabbit）团队在2.0版本中打造了“本地任务模式”，选用基于Apache-2.0开源协议的Codex CLI作为底层执行引擎。在FrontierHarness v1.1跨模型评测中，Codex CLI在任务通过率、费用成本与执行速度等指标的综合评测中处于最优区间。 依托这一高性能底座，页问打通了浏览器自研的网页控制接口（Tabbit CLI）与本地文件权限：处理涉及网页操作的任务时，AI可直接复用已…",
-      "publishedAt": "2026-12-15T12:56:00.000Z",
-      "author": "",
-      "sourceId": "leiphone",
-      "sourceName": "雷峰网",
-      "category": "cn",
-      "id": "dda4612c0ddc03f9"
-    },
-    {
-      "title": "API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1",
-      "url": "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html",
-      "summary": "12 月 14 日，模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1。在原有实时视听理解、全双工语音交互及任务执行能力的基础上，新版本进一步升级了视觉主动交互、多人对话识别及场景化接话策略，并新增面向 Always On（持续在线）场景的待机模式。 在此前公布的两项公开基准测试中，MOSS-Live 六项全双工交互指标均优于GPT-Live。模思也在持续建设开发者生态，已有不少开发者将 MOSS-Live 接入宇树机器人、Rokid 智能眼镜等智能硬件。 随着新版本发布，模思智能同步宣布，12月14日至20日，MOSS-Live 1.1 API 面向开发者限时免费开放。 面向持续在线场景， MOSS-Live 升级全双工实时交互 传统 AI 语音交互方案大多采用 “ 语音识别（ ASR ） + 大语言模型（ LLM ） + 语音合成（ TTS ） ” 的级联架构，沿用对讲机式的交互逻辑，需要双方轮流发言，尚未脱离轮次式应答的局限。 全双工（ Full-Duplex ）则允许通信双方同时发送和接收信息。体现在语音交互上，就…",
-      "publishedAt": "2026-12-15T11:28:00.000Z",
-      "author": "",
-      "sourceId": "leiphone",
-      "sourceName": "雷峰网",
-      "category": "cn",
-      "id": "6318b45c34bc7dc9"
-    },
-    {
-      "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
-      "url": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
-      "summary": "2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。 在这些业务背后，有一支长期为算法研发提供支撑的数据团队。带领这支团队的，是文远知行001号员工霍达。近十年来，他们持续建设覆盖数据采集、处理、训练、仿真与评测的基础设施，支撑模型快速迭代。 相比文远知行的业务进展，霍达本人鲜少出现在公众视野。此前，互联网上关于他的详细资料并不多，公开照片也寥寥无几。然而，在与雷峰网的交流中，他谈起近十年的创业经历，却有着讲不完的故事。 霍达的职业起点并非自动驾驶。他曾任职于诺基亚北京研究院，后赴美国加州大学尔湾分校深造，研究多媒体技术。求学期间，他加入硅谷创业团队，参与开发基于时尚博主搭配数据的AI穿搭推荐产品。公司被收购后，他转入神州优车北美研究院，参与早期自动驾驶研发。 2017年文远知行于硅谷成立，霍达从第一天起便着手搭建数据系统。多年的工作经验告诉他，算法工程师不应该把时间浪费在处理数据上，而应该随时从平台拿到需要的数据，专心训练模型。训练结束后，再通过仿真和评测找到问题，把对应数据送…",
-      "publishedAt": "2026-12-15T10:53:00.000Z",
-      "author": "",
-      "sourceId": "leiphone",
-      "sourceName": "雷峰网",
-      "category": "cn",
-      "id": "4dcfdbbba2736c59"
-    },
-    {
-      "title": "智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？",
-      "url": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html",
-      "summary": "“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。 今年11月，成立仅9个月的重卡自动驾驶公司易博图完成两轮近4亿元融资，其运营重卡数量已超过100辆；过去主营港口无人驾驶业务的斯年智驾宣布进军跨境干线物流市场。 乘用车智驾企业也开始布局干线物流领域。去年底，卓驭科技宣布进入重卡智驾市场，不到一年时间，其合作客户已覆盖国内六大头部重卡品牌。 几年前，干线无人驾驶卡车曾是自动驾驶行业最受资本关注的赛道之一。但经过数年的研发和商业化探索，一些企业转向辅助驾驶，一些企业则因为资金问题收缩业务，甚至退出市场。 上一批创业公司尚未盈利，新一批企业却开始入场。相比几年前，今天的干线智驾卡车生意，是否已经更容易了？ 自主干线智驾，入场门槛降低 几年前，自动驾驶公司进入一个新的应用场景，通常需要重新采集大量数据，并针对特定场景开发算法。随着端到端及大模型技术的成熟，智驾公司能以更低成本，开拓新业务。 以卓驭为例，将乘用车智驾基础模型迁移至重卡，仅用了两至三个月就完成了技术可行性验证。此前，卓驭已经使用30亿公里的…",
-      "publishedAt": "2026-12-15T10:45:00.000Z",
-      "author": "",
-      "sourceId": "leiphone",
-      "sourceName": "雷峰网",
-      "category": "cn",
-      "id": "478543950acb5730"
-    },
-    {
-      "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
-      "url": "https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html",
-      "summary": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。 自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件，并测试不同驾驶决策。这要求虚拟世界不仅能生成场景，还能模拟交通参与者的行为，世界模型由此成为自动驾驶研发的重要基础设施。 今年2月，Waymo发布Waymo World Model，支持场景控制、多传感器数据生成、不同驾驶决策推演及长时间仿真。随后，英伟达发布面向物理AI的世界基础模型Cosmos 3，百度也于11月推出自动驾驶世界模型Apollo World。 从自动驾驶公司到AI科技巨头，越来越多企业加入了这场创造驾驶经验的竞争。 12月9日，文远知行发布新一代自研世界模型WeRide GENESIS 2.0，让自动驾驶系统能够在高度可控的数字世界中反复训练，并推演不同驾驶决策可能带来的结果。 不过，随着世界模型的生成能力越来越强，一个新的问题也随之出现：如果虚拟世界中的车辆、行人及其交互行为本身存在偏差，那么生成的驾驶经验越多，这种偏差…",
-      "publishedAt": "2026-12-15T10:40:00.000Z",
-      "author": "",
-      "sourceId": "leiphone",
-      "sourceName": "雷峰网",
-      "category": "cn",
-      "id": "8336b661fd3efb9f"
-    },
-    {
-      "title": "超60项配置升级，问界新M7正式上市",
-      "url": "https://www.leiphone.com/category/industrynews/KxEeMYxeMWwQcFf5.html",
-      "summary": "2026年12月15日，幸福旗舰问界新M7正式上市。新车提供增程与纯电双动力、阔五座与享六座布局，采用整车一体架构设计，以超60项配置升级实现全面焕新，为用户带来幸福新答案。 问界新M7价格惊喜，诚意满满！新车售价28.98万元起，2027年1月31日前下定可享至高32000元首销权益，包含10000元通用选配金、价值10000元主驾零重力座椅、价值12000元舒享包等 ，全国规模交付也即将开启。（雷峰网）",
-      "publishedAt": "2026-12-15T10:37:00.000Z",
-      "author": "",
-      "sourceId": "leiphone",
-      "sourceName": "雷峰网",
-      "category": "cn",
-      "id": "f04549a713c9ad2e"
-    },
-    {
-      "title": "韩国全民 AI 服务启用第一天故障频发",
-      "url": "https://www.solidot.org/story?sid=86175",
-      "summary": "韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，用户可通过手机应用、电话、短信、电视等多种方式使用该服务。",
-      "publishedAt": "2026-12-15T16:06:54.000Z",
-      "author": "",
-      "sourceId": "solidot",
-      "sourceName": "Solidot",
-      "category": "cn",
-      "id": "48a5094cee745c6a"
-    },
-    {
-      "title": "甲骨文可能终止了 VirtualBox 项目开发",
-      "url": "https://www.solidot.org/story?sid=86174",
-      "summary": "虽然目前还没有正式声明，但种种迹象显示甲骨文可能终止了 VirtualBox 项目开发，解散了相关团队。目前绝大多数 Linux 虚拟化方案是基于 KVM，而 VirtualBox 不再具备竞争优势。 VirtualBox 资深开发者 Klaus Espenlaub 在回应一则 Pull Request 时说，人都走光了，没有人能更新官方库了。另一名 GitHub 用户称，甲骨文解雇了整个开发团队，放弃了这个项目。对 VirtualBox Git 活跃度的观察发现，自 9 月底以来，其活跃度出现暴跌。9 月以来的大部分活动都是维护性质的工作，而且几乎是由同一个人完成。VirtualBox 核心负责人兼架构师 Knut St.Osmundsen 已于 10 月离职，不再受雇于甲骨文公司，他在该项目上投入了 24 年时间，如今在一家安全公司工作。另一名负责 VirtualBox 内核模块的工程师于 11 月离职，还有多名项目开发者目前处于寻找新工作阶段。",
-      "publishedAt": "2026-12-15T13:26:34.000Z",
-      "author": "",
-      "sourceId": "solidot",
-      "sourceName": "Solidot",
-      "category": "cn",
-      "id": "e5b8e45f4f7b1ffa"
-    },
-    {
-      "title": "山东研究发现数学性别刻板印象与数学学习焦虑正相关",
-      "url": "https://www.solidot.org/story?sid=86173",
-      "summary": "对山东临沂一所公立中学一群平均年龄 13.5 岁、女生占 55% 的 469 名初一和初二学生的调查发现，数学性别刻板印象与数学学习焦虑正相关。数学性别刻板印象程度越高，其数学焦虑感越强，数学学习投入水平越低。女生尤其容易受负面刻板印象的影响，担心自己的表现会印证“女孩数学不好”的刻板标签。而男孩则面临更大的表现数学好的压力，加剧其学习焦虑。研究人员强调，数学性别刻板印象只是导致数学学习焦虑的众多因素之一。",
-      "publishedAt": "2026-12-15T13:05:19.000Z",
-      "author": "",
-      "sourceId": "solidot",
-      "sourceName": "Solidot",
-      "category": "cn",
-      "id": "0d87dd9cefe512c7"
-    },
-    {
-      "title": "减少娱乐性质的屏幕使用有助于改善心理健康",
-      "url": "https://www.solidot.org/story?sid=86172",
-      "summary": "数字设备已成为日常生活中的一部分，但过度使用屏幕可能会对心理健康产生负面影响。沙特 Sattam bin Abdulaziz 王子大学的研究人员对本校的本科生展开了一项减少娱乐屏幕使用的实验。80 名学生被随机分配到实验组和对照组。实验组的学生在两周内将非学习类的屏幕使用时间减少 50%，对照组不变。结果显示，实验组参与者的感知压力和负面情绪相比对照组显著降低。研究结果表明，有目的地暂时减少非学习类屏幕使用时间，有助于提升心理健康水平。",
-      "publishedAt": "2026-12-15T11:47:58.000Z",
-      "author": "",
-      "sourceId": "solidot",
-      "sourceName": "Solidot",
-      "category": "cn",
-      "id": "11bc2b0e46b4f4ae"
-    },
-    {
-      "title": "猴子使用类似算法的方法解决背包问题",
-      "url": "https://www.solidot.org/story?sid=86171",
-      "summary": "打包行李或平衡预算之类的任务旨在规定限制内选出最优的组合。这种任务被称为背包问题，属于 NP 完全问题，也就是随着选项的增加，组合数会呈指数级增长。一项对猴子神经元活动的研究发现，猴子会使用类似算法的方法解决背包问题。人类依赖算术去解决背包问题，但猴子显然不会算术。对猴子的背包问题实验发现，大部分情况，猴子采用的是所谓的“贪心算法（greedy algorithm）”，也就是先选价值最高的，接着选下一个，依此类推。但在 30% 的试验中，猴子的选择符合更复杂的算法逻辑，构建并比较多种组合，因此做出决定的时间也更长。研究人员通过植入电极记录了猴子背外侧前额叶皮层 202 个神经元活动数据，该大脑区域在工作记忆和高级认知功能中发挥重要作用。",
-      "publishedAt": "2026-12-15T11:20:55.000Z",
-      "author": "",
-      "sourceId": "solidot",
-      "sourceName": "Solidot",
-      "category": "cn",
-      "id": "1537b8928a307ee7"
-    },
-    {
-      "title": "针对微软 IIS 漏洞的攻击在扩大",
-      "url": "https://www.solidot.org/story?sid=86170",
-      "summary": "微软上周的例行安全更新修复了高危漏洞 CVE-2026-142748 aka NemesIIS，该漏洞的风险评分为 9.8/10 分。在发布补丁数小时内，众多黑客组织就在 AI 工具帮助下对尚未及时打上补丁的 IIS 服务器展开攻击。安全公司 ESET 周一报告称发现了一种蠕虫病毒，其设计目的旨在对互联网进行详尽扫描，搜寻存在 NemesIIS 漏洞的服务器，在发现后对其发动攻击。受攻击影响的美国政府机构包括 NASA、能源部、专利局、国家公园管理局，以及橡树岭国家实验室和内华达国家安全基地等政府相关实体。任何安装了 IIS 的 Windows 服务器管理员都应确保服务器已安装所有补丁，检查日志以确认服务器是否已被入侵。",
-      "publishedAt": "2026-12-15T09:02:26.000Z",
-      "author": "",
-      "sourceId": "solidot",
-      "sourceName": "Solidot",
-      "category": "cn",
-      "id": "b8c491f1b0afcb61"
-    },
-    {
-      "title": "AI 如何影响哈佛的 Math 55 课",
-      "url": "https://www.solidot.org/story?sid=86169",
-      "summary": "Math 55 是哈佛大学面向大一学生的数学选修课，以难度极高和进度极快著称，它包括了 Studies in Algebra and Group Theory (Math 55a)和 Studies in Real and Complex Analysis(Math 55b)。比尔盖茨大一曾选修过 Math 55，最后拿到了 B+ 的成绩，他可能意识到自己的数学天赋并不那么出众，大二他创办了微软。另一位选修过 Math 55 的是最近因为 AI 证明黎曼猜想而引发广泛关注的数学家 Levent Alpöge。今年选修 Math 55 的学生正处于一个特殊时刻，整个数学领域正经历一场重塑。当这批哈佛新生还在读初中时，AI 在基础算术方面的表现甚至不如小学生；当他们读高中时，AI 已能在国际数学奥林匹克竞赛中获得金牌；当他们搬进大学宿舍时，AI 已能解决一系列长期困扰人类的数学难题了。自微积分诞生以来，数学还从未发生过如此巨大的变革。随着 AI 前沿实验室在数学上投入数亿美元，数学成为衡量 AI 技术进步最直观的标尺。选修过 Math 55 的哈佛数学教授 Lauren Williams…",
-      "publishedAt": "2026-12-15T08:14:12.000Z",
-      "author": "",
-      "sourceId": "solidot",
-      "sourceName": "Solidot",
-      "category": "cn",
-      "id": "c53f436eb8a50e40"
-    },
-    {
-      "title": "微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒",
-      "url": "https://www.solidot.org/story?sid=86168",
-      "summary": "微软内部团队用 Rust 语言重写了 Xbox app，将启动时间减少到 1.7 秒。Xbox 业务 CEO Asha Sharma 称，重写后的应用启动时间不到两秒，且内存占用降低了 70%。相比下，目前的 Xbox app 启动需要 10.7 秒，而即将推出的新版本启动时间为 4.6 秒，但暂时不清楚用 Rust 开发的版本何时会推出。Discord 公司最近也在用 Rust 语言重构其桌面和移动客户端，与微软的结果类似，早期测试显示大幅降低了内存占用和减少了启动时间。",
-      "publishedAt": "2026-12-15T07:24:16.000Z",
-      "author": "",
-      "sourceId": "solidot",
-      "sourceName": "Solidot",
-      "category": "cn",
-      "id": "c090532e1520f1ef"
-    },
-    {
-      "title": "把 AI 塞进原有的研发流程，就能提效吗？",
-      "url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm",
-      "summary": "",
-      "publishedAt": "2026-12-15T23:15:52.000Z",
-      "author": "凌敏",
+      "publishedAt": "2026-12-16T14:17:37.000Z",
+      "author": "陈姚戈",
       "sourceId": "infoq-cn",
       "sourceName": "InfoQ 中文",
       "category": "cn",
-      "id": "0d696b19fa98beff"
+      "id": "47d559e66baaaab7"
     },
     {
-      "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
-      "url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF",
+      "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
+      "url": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs",
       "summary": "",
-      "publishedAt": "2026-12-15T20:30:22.000Z",
-      "author": "Akamai",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "author": "Anthony Alford",
       "sourceId": "infoq-cn",
       "sourceName": "InfoQ 中文",
       "category": "cn",
-      "id": "19ef4b845e7492b5"
+      "id": "894c8626863e122a"
     },
     {
-      "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
-      "url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s",
+      "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi",
       "summary": "",
-      "publishedAt": "2026-12-15T20:24:50.000Z",
-      "author": "李冬梅",
-      "sourceId": "infoq-cn",
-      "sourceName": "InfoQ 中文",
-      "category": "cn",
-      "id": "500a00d47f830a63"
-    },
-    {
-      "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
-      "url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj",
-      "summary": "",
-      "publishedAt": "2026-12-15T19:54:54.000Z",
-      "author": "作者：Andrii Veremiienko",
-      "sourceId": "infoq-cn",
-      "sourceName": "InfoQ 中文",
-      "category": "cn",
-      "id": "7557f78370ed4b11"
-    },
-    {
-      "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G",
-      "summary": "",
-      "publishedAt": "2026-12-15T19:30:00.000Z",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
       "author": "AICon 全球人工智能开发与应用大会",
       "sourceId": "infoq-cn",
       "sourceName": "InfoQ 中文",
       "category": "cn",
-      "id": "f259bc387e74ba7c"
+      "id": "385a6fac059288af"
     },
     {
-      "title": "淘天 SRE Agent：长程任务后训练实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9",
+      "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+      "url": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf",
       "summary": "",
-      "publishedAt": "2026-12-15T19:20:00.000Z",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "author": "作者： Craig Risi",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "85c37d55f92fdd5c"
+    },
+    {
+      "title": "Chrome 154 原生支持响应式 iframe，但开发者还不能删掉旧代码",
+      "url": "https://www.infoq.cn/article/TmI1FHLEsoTdqBrGLrJN",
+      "summary": "",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "author": "作者：Daniel Curtis",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "d59721a0d7869d0e"
+    },
+    {
+      "title": "构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/csClJCxLQQba7FeLymTO",
+      "summary": "",
+      "publishedAt": "2026-12-16T11:30:00.000Z",
       "author": "AICon 全球人工智能开发与应用大会",
       "sourceId": "infoq-cn",
       "sourceName": "InfoQ 中文",
       "category": "cn",
-      "id": "f080ec88c33e322e"
+      "id": "10da3e89d3fb0d44"
     },
     {
-      "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
-      "url": "https://www.oschina.net/news/504313/openai-skydive",
-      "summary": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。 先简单介绍一下 Skydive，它是 OpenAI 为 Mac 版 ChatGPT 桌面应用新增的功能，不是独立软件。你对着它说话或者打字，它就去操作你的电脑——移动鼠标、点按钮、敲键盘、在应用之间来回切换。整个过程...",
-      "publishedAt": "2026-12-15T09:44:20.000Z",
+      "title": "英伟达开源表格语言预测模型 Kumo-Labs TLP",
+      "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model",
+      "summary": "一张表格里能挖出的信息，往往不只在数字上。 同样是给一笔新交易判风险，表格里那几个字段本身说明不了太多。真正决定判断的是表外的知识：这一列记的是什么、什么样的情况意味着可疑、银行的规则上周改过哪一条。人做这种事的时候脑子里装着这些，模型却通常只能看见表。 NVIDIA 在 12 月 15 日发布了一个叫 Kumo-Lab...",
+      "publishedAt": "2026-12-16T09:56:32.000Z",
       "author": "",
       "sourceId": "oschina",
       "sourceName": "开源中国",
       "category": "cn",
-      "id": "fea7f22bb49e23ab"
+      "id": "91de9b818f93e870"
     },
     {
-      "title": "Ubuntu 文档团队负责人宣布离职，未来投身非洲开源运动",
-      "url": "https://www.oschina.net/news/504312",
-      "summary": "Daniele Procida 在 Canonical 的最后一天是 2026 年 12 月 31 日。 这个消息如果不看内容，很容易被读成又一个人事变动。但读完他的离职说明会发现，这是一篇感谢信，不是控诉信。 他 2021 年入职，担任 Canonical 工程总监，同时是公司的文档负责人。五年半后，文档团队从 4 人变成 40 人，而公司总人数从 650 涨到 16...",
-      "publishedAt": "2026-12-15T07:13:09.000Z",
+      "title": "别盲目信任你的 Agent，它会不经意“泄露”大模型 API key",
+      "url": "https://www.oschina.net/news/504345",
+      "summary": "损失是 40 美元。代价是作者从此不再信任任何「在本地跑 Agent 很方便」的说法。 博客作者 Andrei Sviridov 在 11 月 18 日写了这篇记录。开头是某天醒来收到 OpenAI 的异常活动提醒，登录后台一看，账户超出了限额，欠了 40 美元。他原本只在 100 美元的档位，而且只跑几个小项目，所以损失不大——这笔钱正好够让他意识...",
+      "publishedAt": "2026-12-16T08:28:02.000Z",
       "author": "",
       "sourceId": "oschina",
       "sourceName": "开源中国",
       "category": "cn",
-      "id": "c13052765ea8784c"
+      "id": "e2151ecccd9fcb40"
     },
     {
-      "title": "Rust 需要“去中心化”治理",
-      "url": "https://www.oschina.net/news/504311/rust-needs-to-decentralize",
-      "summary": "上面这张图来自 ‌Jynn Nelson 最新文章《Rust 需要去中心化》的统计，横轴是提案接受的年份，纵轴是当年那些提案里「至今仍未处理」的比例。2023 年那一列，详细设计类提案还有 25% 挂着没动，而 2024 年只有 10% 出头。 ‌Jynn Nelson 是 Rust 项目的重要核心贡献者‌，目前担任 Ferrous Systems 的编译器团队负责人，...",
-      "publishedAt": "2026-12-15T06:43:28.000Z",
+      "title": "JS 网页全自动翻译 v4.2 发布配套翻译模型",
+      "url": "https://www.oschina.net/news/504342",
+      "summary": "两行 js 实现 html 全自动翻译。 无需改动页面、无语言配置文件、无 API Key、对 SEO 友好！ 发布配套模型 GLMMT-1.8B 下载： https://huggingface.co/xnx3/glmmt，他是在腾讯混元 Hy-MT3-1.8B 的权重基础上，进行了扩展调整，扩展了词表及新增了相关的模型权重。 它的目的是以标准 HTTP API 的方式提供调用使用，提供标...",
+      "publishedAt": "2026-12-16T07:45:50.000Z",
       "author": "",
       "sourceId": "oschina",
       "sourceName": "开源中国",
       "category": "cn",
-      "id": "8ed95fd2777a046b"
+      "id": "b3da16562d9dbb75"
     },
     {
-      "title": "国行“Apple 智能”正式上线",
-      "url": "https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china",
-      "summary": "12 月 15 日，随着 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 的更新，苹果推出了首批旨在进一步提升中国用户 iPhone、iPad 和 Mac 体验的 Apple 智能功能。 Apple 智能由 Apple 构建的生成式模型驱动。Apple 与阿里巴巴达成合作，在部分 Apple 智能体验中加入对千问的支持，让中国用户能直接在 Siri、写作工具以...",
-      "publishedAt": "2026-12-15T03:55:33.000Z",
+      "title": "DBPanel 1.1.8 发布：面板也能备份，登录可开两步验证",
+      "url": "https://www.oschina.net/news/504337",
+      "summary": "面板能管网站、管备份，可面板自己坏了怎么办？管理员密码漏出去了怎么办？网站迁进来之后，访问、证书、文件有没有问题，往往还要自己再查一遍。 DBPanel 1.1.8 把这几件事收进面板：面板自身可备份、可定时备份；登录可开两步验证并管理会话；网站运行、诊断、单站迁入和文件监测也都能在后台看清。目标很明确：不只是...",
+      "publishedAt": "2026-12-16T06:53:38.000Z",
       "author": "",
       "sourceId": "oschina",
       "sourceName": "开源中国",
       "category": "cn",
-      "id": "0ec23d041ea278ca"
+      "id": "97419f6a9cbfc027"
     },
     {
-      "title": "「豆包手机」系统级智能体服务已下线",
-      "url": "https://www.oschina.net/news/504303",
-      "summary": "12 月 14 日晚 22 点，豆包手机助手下线了系统级智能体服务。涉及努比亚 M153 和 NaviX Ultra 两款机型。两款机上的豆包 App 和语音助手还能正常用，下线的只是「替用户操作手机」那部分。 这件事的标志性在于，被下线的是产品最大的卖点。 2025 年 12 月 1 日，字节跳动发布豆包手机助手技术预览版，和中兴合作推出工程...",
-      "publishedAt": "2026-12-15T03:30:48.000Z",
+      "title": "开源版23.0发布，禅道正式迈向“智能研发工厂”，AI对话和智能体支持编码，工时和需求规模增加按人天记录，表单支持自动保存，看板样式升级",
+      "url": "https://www.oschina.net/news/504324",
+      "summary": "大家好，禅道开源版23.0正式发布！本次发布，禅道将AI深度融入研发全流程，正式从研发管理软件升级为智能研发工厂——让AI进入项目每一个环节，让研发更高效，让交付更从容。 在智能研发工厂中，需求阶段即可由AI智能识别需求规模，自动拆解需求、辅助需求评审并完成价值评估，让需求进入研发前更清晰、更可控；研发阶段...",
+      "publishedAt": "2026-12-16T05:27:13.000Z",
       "author": "",
       "sourceId": "oschina",
       "sourceName": "开源中国",
       "category": "cn",
-      "id": "81d10082c5aa878d"
+      "id": "2150a72c756c94d5"
     },
     {
-      "title": "DeepSeek V4.1-Flash-1214 发布，强化模型执行长程复杂任务的 CUA 能力",
-      "url": "https://www.oschina.net/news/504301/deepseek-v4-1-flash-1214",
-      "summary": "DeepSeek V4.1 Flash 昨晚更新到了 1214 版本（版本号里的 1214 是日期，上一次更新是 1017）。官方网页端、APP 和 API 已经同步换成新模型，调用方式不用改。 根据官方公告，V4.1-Flash-1214 增强了 CUA 能力，也就是 Computer Use Agent。模型可以通过 Agent 框架，在后台使用电脑、读取屏幕信息、完成一系列操作，替用...",
-      "publishedAt": "2026-12-15T02:34:03.000Z",
+      "title": "财报CT 发布 Python 零依赖 SDK 与远程免 Key MCP 服务：支持 5,580+ 家 A 股法定财报硬红线核查",
+      "url": "https://www.oschina.net/news/504322",
+      "summary": "财报CT（CaibaoCT）是一套面向 A 股上市公司公开财务报告的分析与核查工具。近日，财报CT 发布了 9.0.0 版本，提供基于 Python 标准库的 SDK 和远程 MCP 服务，支持财务风险筛查、同业指标对比及现金流分析等功能。 本次发布的核心亮点包括： 1. 纯 Python 标准库零依赖负向滤网：pip install caibaoct 不引入任何第三方...",
+      "publishedAt": "2026-12-16T04:18:01.000Z",
       "author": "",
       "sourceId": "oschina",
       "sourceName": "开源中国",
       "category": "cn",
-      "id": "696dc8f494d93322"
+      "id": "7a8febdeb6432c82"
     }
   ],
   "reports": [
