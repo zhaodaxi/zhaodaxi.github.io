@@ -1,0 +1,1752 @@
+{
+  "date": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "generatedAt": "2026-12-31T03:55:58.697Z",
+  "items": [
+    {
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "summary": "Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neural netwo…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Gilles Dejaegere",
+      "tags": [
+        "cs.AI"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "0706c566f5cbd20f"
+    },
+    {
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "summary": "With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated finetun…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Yue Zhang, Nhan Nguyen, Radhika Bhargava",
+      "tags": [
+        "cs.AI"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "c7e56687eb4353a1"
+    },
+    {
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "summary": "Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One judge serves many agents across business domains, so the SOP is the only business knowledge it has. A run the…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Ankur Tomar",
+      "tags": [
+        "cs.AI"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "7b9d2c5127e324aa"
+    },
+    {
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "summary": "Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering loss compares the spatial organisation of atomic features in predicted and native ligands across four wavelet…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Abdeljalil Zoubir, Badr Missaoui",
+      "tags": [
+        "cs.AI"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "85dcb6c51803d902"
+    },
+    {
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "url": "https://arxiv.org/abs/2612.45553",
+      "summary": "In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked together: equipment, requirements, maintenance routines, assignments, occurrences and calendar. This paper formalises a maintenance-plan restructuring met…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Nelson Atangana",
+      "tags": [
+        "cs.AI"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "6d5cb8311816d6bf"
+    },
+    {
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "url": "https://arxiv.org/abs/2612.45556",
+      "summary": "This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the modeling reliability of ORPilot. The solution validation component involves an LLM age…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Guangrui Xie",
+      "tags": [
+        "cs.AI"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "758fc200a8e09d2c"
+    },
+    {
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "url": "https://arxiv.org/abs/2612.45560",
+      "summary": "Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individual stages, and they largely leave the decision of whether to estimate to the user. In this work, we introduc…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Xuan Chen, Shuo Wang, Yi Zhang, Wendy Jung, Rui Song, Hengrui Cai, Wei Zhang, Di Zeng, Vincent Gao",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "econ.EM",
+        "stat.ME"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "464fbcdf69cdcd38"
+    },
+    {
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+      "url": "https://arxiv.org/abs/2612.45601",
+      "summary": "Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remains challenging. Mixture-of-Experts (MoE) execution strategies distribute computation and memory differently…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Helya Hosseini, Sanjali Yadav, Bahar Asgari",
+      "tags": [
+        "cs.AI",
+        "cs.DC",
+        "cs.PF"
+      ],
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI",
+      "category": "papers",
+      "id": "ee194be26e9fffa3"
+    },
+    {
+      "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
+      "url": "https://arxiv.org/abs/2612.45397",
+      "summary": "Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time. We compare AdamW, Muon, Shampoo, and sampled-Fisher K-FAC on Transformer and Mamba-2 language models with about 150M and 300M parameters. Each advanced optimizer acts on the same hidden linear matrices, a…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Kavin Ravi",
+      "tags": [
+        "cs.LG"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "017379c83b548011"
+    },
+    {
+      "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+      "url": "https://arxiv.org/abs/2612.45398",
+      "summary": "Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\\mathcal{F}_{\\mathcal{L}}=\\mathcal{F}_0$) across ten multifidelity physics tasks, frozen-weight models (qwen4-max, deepseek-v4-pro) beat a strong classical rule (ARD-Var) in 21/32 two-rou…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Hang Diao, Fan Zhang",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.NE"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "073a0adcfe9c180f"
+    },
+    {
+      "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+      "url": "https://arxiv.org/abs/2612.45402",
+      "summary": "The rapid advancement of generative artificial intelligence has catalyzed a paradigm shift in quantitative finance, transitioning from traditional point forecasting toward comprehensive financial time-series generation (FTSG) across extrapolation, imputation, and full-scale data synthesis. This transition is motivated by the critical need to simulate rare m…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Yingxiao Zhang, Jiaxin Duan, Yue Zou, Ke Feng, Jing Xiao",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "9cd206de68ed8c3a"
+    },
+    {
+      "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
+      "url": "https://arxiv.org/abs/2612.45444",
+      "summary": "Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control. In addition to enabling smarter compressor scheduling, short-term forecasts support the integration of compressed air energy storage as a buffer in flexible manufacturing environments. T…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Vincent Bezold, Nathanael Weckerlein, Felix Schnell, Alexander Sauer",
+      "tags": [
+        "cs.LG",
+        "cs.SY",
+        "eess.SY"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "94d67531f014ec11"
+    },
+    {
+      "title": "Machine Learning-Based Radon Monitoring System",
+      "url": "https://arxiv.org/abs/2612.45478",
+      "summary": "Radon (Rn) is a biological threat to cells due to its radioactivity. It is capable of penetrating the human body and damaging cellular DNA, causing mutations and interfering with cellular dy-namics. Human exposure to high concentrations of Rn should, therefore, be minimized. The con-centration of radon in a room depends on numerous factors, such as room tem…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Diego Valcarce, Alberto Alvarellos, Juan Ram\\'on Rabu\\~nal, Juli\\'an Dorado, Marcos Gestal",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "c7f303ef882c3d4a"
+    },
+    {
+      "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
+      "url": "https://arxiv.org/abs/2612.45481",
+      "summary": "Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throughput. Existing graph diffusion models confront a trilemma across dense $O(n^2)$ matrix noising on an $n$-v…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Guoqing Zhang, Hanyu Ouyang, Chunbo Luo",
+      "tags": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "c60492090c851191"
+    },
+    {
+      "title": "Learning Coordinate Systems in Finite-Field Neural Networks: Sample Complexity, Representation and Arithmetic Limitations",
+      "url": "https://arxiv.org/abs/2612.45490",
+      "summary": "A classifier can recover the right projections and still misclassify inputs. We isolate the effects of projection choice, threshold fitting and modular aggregation on six synthetic tasks over prime fields. Our procedure ranks projection magnitudes by absolute correlation with the labels, fits a threshold on the same examples and embeds the classifier in a n…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Athanasios Angelakis",
+      "tags": [
+        "cs.LG",
+        "cs.NE"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "9d88738f4d683b72"
+    },
+    {
+      "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
+      "url": "https://arxiv.org/abs/2612.45524",
+      "summary": "Prior-fitted networks (PFNs) for graphs classify nodes on arbitrary graphs in a single forward pass. However, how their predictions are formed across layers remains unclear. For tabular foundation models, mechanistic studies show that depth performs iterative refinement and that a single looped transformer block can recover a full-depth model. We investigat…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Jeongwhan Choi, Jonghyeok Shin, Jongwoo Kim, Woosung Kang, Noseong Park",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "sourceId": "arxiv-cs-lg",
+      "sourceName": "arXiv cs.LG",
+      "category": "papers",
+      "id": "a747088bbdb0987a"
+    },
+    {
+      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520",
+      "summary": "What can a teacher still improve when the student already gets every answer right? Drawing on gifted education, we study how sparse in-context teaching changes the efficiency and solution strategies of large language models (LLMs) when accuracy is near its ceiling. On 200 procedural mathematics problems, gemini-4-hydrogen produces correct answers with compl…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Yiwei Liu",
+      "tags": [
+        "cs.CL"
+      ],
+      "sourceId": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL",
+      "category": "papers",
+      "id": "4217f0b66a0bdeba"
+    },
+    {
+      "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+      "url": "https://arxiv.org/abs/2612.45557",
+      "summary": "Can steering with a single token change a language model's choice of strategy without prescribing a method? We select 30 feed-forward channels by their alignment with the token's output vector and apply fixed offsets only during thinking. On 100 theorems sampled twice, Qwen3-4B-Thinking-2507 produced 152 valid proofs in 200 attempts per condition. Steering…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Hongnian Huang, Tung-Ling Li, Hongliang Liu",
+      "tags": [
+        "cs.CL"
+      ],
+      "sourceId": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL",
+      "category": "papers",
+      "id": "b913e120c469db10"
+    },
+    {
+      "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
+      "url": "https://arxiv.org/abs/2612.45573",
+      "summary": "KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation, which wastes KV cache, or underallocation, which can cause degradation in the task performance score, a.k.a. the task score. We present BRACE-KV, a framework that se…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Hyunjin Yi, Oteo Mamo, Olga Kogiou, Guang Wang, Weikuan Yu",
+      "tags": [
+        "cs.CL"
+      ],
+      "sourceId": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL",
+      "category": "papers",
+      "id": "6196dbdbf5ec20d5"
+    },
+    {
+      "title": "GATOR: What Makes Conversations Successful in Collaborative Navigation?",
+      "url": "https://arxiv.org/abs/2612.45603",
+      "summary": "When people navigate together, they acquire knowledge from the environment and communicate through language to build a shared mental model of it. How they do so when neither knows where the other is remains understudied, particularly outdoors. To study this setting, we developed GATOR (Guide and Tourist Outdoor Race), a 2-player game set in a virtual, stree…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Kourosh T. Baghaei, Dieter Pfoser, Antonis Anastasopoulos",
+      "tags": [
+        "cs.CL"
+      ],
+      "sourceId": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL",
+      "category": "papers",
+      "id": "66609382c11152a8"
+    },
+    {
+      "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+      "url": "https://arxiv.org/abs/2612.45621",
+      "summary": "When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank. We measure the slot prior directly, in a controlled setting…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Soroush Mehri, Mehrdad Mehrbod, Mojtaba Ebadi, Maziar Gomrokchi",
+      "tags": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "sourceId": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL",
+      "category": "papers",
+      "id": "e1d139559dd7853f"
+    },
+    {
+      "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
+      "url": "https://arxiv.org/abs/2612.45628",
+      "summary": "Language models are increasingly used as judges of whether a text carries new information, or originality. We report ten preregistered experiments on such LLM-as-a-judge novelty scores, built on a bank of true, unpublished quantitative findings whose absence from the web holds by construction. When surface specificity is matched, a forced-choice judge separ…",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Soroush Mehri, Mehrdad Mehrbod, Mojtaba Ebadi, Maziar Gomrokchi",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "sourceId": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL",
+      "category": "papers",
+      "id": "46fee524321714a0"
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "7c825765ca7384c2"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "4fab33da78714cc2"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "485b3725f878d0a2"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "bcb138e2775990be"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "author": "",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "research",
+      "id": "f0d10c2831494cc6"
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "author": "News from Google Team",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "research",
+      "id": "cfa353ab78cfbcc4"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "author": "News from Google Team",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "research",
+      "id": "e69ef195ac7c9208"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "author": "Blog Team",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "research",
+      "id": "2962f1a0774c099d"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "author": "Molly McHugh-Johnson",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "research",
+      "id": "f4ae65540302e79d"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "author": "James Manyika, Koray Kavukcuoglu, Demis Hassabis",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "research",
+      "id": "4f3661a595576792"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "summary": "",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "research",
+      "id": "626a9cf1fa76876d"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "research",
+      "id": "405742c61e44c0a9"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "summary": "",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "research",
+      "id": "426d0015ac991523"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "research",
+      "id": "4cebee8e00bfdb0d"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "summary": "",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "author": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "research",
+      "id": "f32437f6f03eec58"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "summary": "",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "67626c11204e8ab4"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": "",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "52890464b930b8e6"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "69748ed582278ac1"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "26040c66e29ca444"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "summary": "",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "research",
+      "id": "ee706ac258555a12"
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+      "publishedAt": "2026-12-30T12:44:22.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "a9672faeed382c7e"
+    },
+    {
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "7576effde48e3952"
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+      "publishedAt": "2026-12-30T01:19:23.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "2e3587f8971567ad"
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript ses…",
+      "publishedAt": "2026-12-29T20:24:35.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "b43fb694a8894f07"
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "summary": "Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "publishedAt": "2026-12-27T12:25:25.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "bd28c6e529969bc7"
+    },
+    {
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "summary": "Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost th…",
+      "publishedAt": "2026-12-27T11:54:04.000Z",
+      "author": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "category": "research",
+      "id": "e47576676425218a"
+    },
+    {
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+      "summary": "Open video on YouTube ↗ Commure ’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofounder and CTO, to talk about how that plays out in one of the messiest parts of American healthcare. Almost ten years ago, Dhruv helped start Athelas. The team built an FDA-cleared device that lets patients check their blood counts at home. Then they offere…",
+      "publishedAt": "2026-12-30T22:45:31.000Z",
+      "author": "Basil Chatha",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "category": "research",
+      "id": "6c6b4e45485d8804"
+    },
+    {
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach",
+      "summary": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on any particular day, but are important nonetheless. With the full 2027 slate announced , the first AIE of 2027 will be our chance to convene on the clearly emerging industry themes: Outcome Engines: after AIE CODE thoroug…",
+      "publishedAt": "2026-12-30T10:40:07.000Z",
+      "author": "swyx .ai",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "category": "research",
+      "id": "dc54a4d66734c30f"
+    },
+    {
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram",
+      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio…",
+      "publishedAt": "2026-12-29T21:57:06.000Z",
+      "author": "Latent.Space",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "category": "research",
+      "id": "ec7ba34467225292"
+    },
+    {
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude",
+      "summary": "This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO ) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier competitors)… but the #deClaude movement is loud enough to feature as a title story. This is a difficult editorial decision because we try to filter out the noise for subscribers, and social media is notoriously fickle and often irrelevant for those with attention spa…",
+      "publishedAt": "2026-12-29T06:27:20.000Z",
+      "author": "swyx .ai",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "category": "research",
+      "id": "7d8995f5808e4cfb"
+    },
+    {
+      "title": "2026 Interconnects year in review",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "summary": "This was an unexpected transition year for me. I left Ai2 , where I felt we were going from strength to strength in building great Olmo models, to my new path at Trillium Labs . This took much longer than I expected. I’ve learned many lessons on how long it takes, and how much hard work it takes, to get momentum on new impactful things. In this time, from when I knew I was bound to leave Ai2 and start something new (around March of this year), until when we launched Trillium in October was almo…",
+      "publishedAt": "2026-12-29T21:40:05.000Z",
+      "author": "Nathan Lambert",
+      "sourceId": "interconnects",
+      "sourceName": "Interconnects",
+      "category": "research",
+      "id": "2615581763e0a8da"
+    },
+    {
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "summary": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research . This is a major step in the story we’ve seen unfold this year in Anthropic’s attempts to control knowledge at the frontier of AI. We’ll walk through the post, and its inferred world model for the future, which is a narrow-minded notion of safety that reduces to “only we can be trusted to build and understand AI.” Subscribe now It is very important to gr…",
+      "publishedAt": "2026-12-19T14:24:43.000Z",
+      "author": "Nathan Lambert",
+      "sourceId": "interconnects",
+      "sourceName": "Interconnects",
+      "category": "research",
+      "id": "845288b050362322"
+    },
+    {
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "summary": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover. So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influe…",
+      "publishedAt": "2026-12-15T12:02:51.000Z",
+      "author": "Nathan Lambert",
+      "sourceId": "interconnects",
+      "sourceName": "Interconnects",
+      "category": "research",
+      "id": "5a4c15ae6b3569a8"
+    },
+    {
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "summary": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models , we’re seeing the biggest wave of anti-open source AI regulation in the last few years. It’s important to note that this isn’t dramatically more egregious behavior, as there have been many seasons with proposals that would harm the open ecosystem in the past (e.g. the SB 1047 debate , which is now well more than two years old). Two federal…",
+      "publishedAt": "2026-12-14T13:46:03.000Z",
+      "author": "Florian Brand",
+      "sourceId": "interconnects",
+      "sourceName": "Interconnects",
+      "category": "research",
+      "id": "94ab00a44bb44b30"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clea…",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "author": "Lee Vinsel",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "category": "research",
+      "id": "b0bdbb3bf5035b91"
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy. Our dataset includes records on surveillance tower…",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "author": "James O'Donnell",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "category": "research",
+      "id": "329ccb6459e0393d"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investi…",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "author": "Lillian Perlmutter, James O'Donnell",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "category": "research",
+      "id": "995fec94d606fbbb"
+    },
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries. Two decades…",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "author": "Daniel Grushkin",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "category": "research",
+      "id": "368b990eff931618"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a le…",
+      "publishedAt": "2026-12-21T19:26:41.000Z",
+      "author": "James O'Donnell",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "category": "research",
+      "id": "b987677b5130a238"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "author": "Jess Weatherbed",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "db46be93d487f006"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "author": "Elizabeth Lopatto",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "990b5c8c6014cb46"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "author": "Hayden Field",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "d3cf9ec9b0150a49"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "author": "Jess Weatherbed",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "2f6b552ac441a5c0"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "author": "Richard Lawler",
+      "sourceId": "the-verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "research",
+      "id": "24f263f28eafc622"
+    },
+    {
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "author": "Alec Flowers",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Developer",
+      "category": "research",
+      "id": "01e93580bc305207"
+    },
+    {
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+      "summary": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "author": "Lavinia Ghita",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Developer",
+      "category": "research",
+      "id": "23899f6c7072b831"
+    },
+    {
+      "title": "Flexible Floating Point Precision and Analysis in CCCL",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl",
+      "summary": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits...",
+      "publishedAt": "2026-12-17T17:39:15.000Z",
+      "author": "Daniel Rodriguez",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Developer",
+      "category": "research",
+      "id": "989155f0d07aea53"
+    },
+    {
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
+      "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the...",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "author": "Cameron Afzal",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Developer",
+      "category": "research",
+      "id": "f21df16520534159"
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that d…",
+      "publishedAt": "2026-12-21T21:30:00.000Z",
+      "author": "",
+      "sourceId": "bair",
+      "sourceName": "BAIR",
+      "category": "research",
+      "id": "c8166988990c0a49"
+    },
+    {
+      "title": "Learning Continually from Inference Compute",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
+      "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically…",
+      "publishedAt": "2026-12-21T20:54:00.000Z",
+      "author": "",
+      "sourceId": "bair",
+      "sourceName": "BAIR",
+      "category": "research",
+      "id": "e8db166bbdc7f952"
+    },
+    {
+      "title": "BAIR at CDC 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026",
+      "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. December 15…",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "author": "",
+      "sourceId": "bair",
+      "sourceName": "BAIR",
+      "category": "research",
+      "id": "9b80275cf74f0361"
+    },
+    {
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor plugin specification and official plugins",
+      "publishedAt": "",
+      "metrics": {
+        "language": "TypeScript",
+        "stars": "33,010",
+        "starsToday": "2,574"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "a50d216def4cada3"
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Python",
+        "stars": "14,989",
+        "starsToday": "2,326"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "359808d7ce0b692e"
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Shell",
+        "stars": "362,594",
+        "starsToday": "1,689"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "637c99109af31ed2"
+    },
+    {
+      "title": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Python",
+        "stars": "46,846",
+        "starsToday": "495"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "8cf5140931d8ef20"
+    },
+    {
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Rust",
+        "stars": "134,152",
+        "starsToday": "1,065"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "ec673bd7694d3a65"
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Python",
+        "stars": "32,296",
+        "starsToday": "2,052"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "3aa32745f514d339"
+    },
+    {
+      "title": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Go",
+        "stars": "97,287",
+        "starsToday": "635"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "5ff4bf30ae94874f"
+    },
+    {
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "summary": "Paused. Updates: thisnick.me/updates",
+      "publishedAt": "",
+      "metrics": {
+        "language": "HTML",
+        "stars": "5,789",
+        "starsToday": "1,024"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "3732e2c296062702"
+    },
+    {
+      "title": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "summary": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "JavaScript",
+        "stars": "70,047",
+        "starsToday": "313"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "8bf41c2345f4ad80"
+    },
+    {
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "publishedAt": "",
+      "metrics": {
+        "language": "Python",
+        "stars": "89,889",
+        "starsToday": "403"
+      },
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "id": "a00764589e2321fb"
+    },
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "summary": "When you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once? As the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interested in exploring. I saw these questions run through some of our most-read stories of 2026. You read about how agents remember what they learn and…",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "author": "Natalie Guevara",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub Blog",
+      "category": "opensource",
+      "id": "832e0f2060f0ee0d"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "summary": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements. A key vulnerability that they found with this great new Mythos model was something that I was r…",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "author": "Pamela Fox",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub Blog",
+      "category": "opensource",
+      "id": "376c6c9453f30ec9"
+    },
+    {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed to be. GitHub's infrastructure has evolved significantly over the years. What began in a small number of bare-metal data centers has expanded into Azure as the platform has grown and its infrastructu…",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "author": "Fabian Aguilar Gomez",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub Blog",
+      "category": "opensource",
+      "id": "c84e675bae6bdab6"
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "summary": "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights. A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our first post about Qubot . But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot’s ow…",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "author": "Tobias Tschuemperlin",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub Blog",
+      "category": "opensource",
+      "id": "a4b0cfc676150df2"
+    },
+    {
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "",
+      "publishedAt": "2026-12-30T22:47:32.000Z",
+      "author": "jacobedawson",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51125724",
+      "metrics": {
+        "points": 388,
+        "comments": 219
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "3f5565af2f0afc73"
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha",
+      "summary": "",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "author": "frabjoused",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51120999",
+      "metrics": {
+        "points": 991,
+        "comments": 472
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "f5abf5aeb9a82a9b"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms",
+      "summary": "",
+      "publishedAt": "2026-12-30T16:38:29.000Z",
+      "author": "jonathanhuang",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
+      "metrics": {
+        "points": 824,
+        "comments": 177
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "8479509107b0a90a"
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "summary": "",
+      "publishedAt": "2026-12-30T16:38:42.000Z",
+      "author": "Tomte",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51120890",
+      "metrics": {
+        "points": 223,
+        "comments": 95
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "f9eb22f441caeb6a"
+    },
+    {
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "summary": "",
+      "publishedAt": "2026-12-31T01:19:32.000Z",
+      "author": "handfuloflight",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51127216",
+      "metrics": {
+        "points": 54,
+        "comments": 28
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "fd0a73d0cd031947"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+      "summary": "",
+      "publishedAt": "2026-12-31T01:14:32.000Z",
+      "author": "devy",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
+      "metrics": {
+        "points": 174,
+        "comments": 41
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "3cf5e18d3f16087e"
+    },
+    {
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "summary": "",
+      "publishedAt": "2026-12-30T22:09:49.000Z",
+      "author": "nickdrozd",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51125212",
+      "metrics": {
+        "points": 124,
+        "comments": 40
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "57a598dafedce850"
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c",
+      "summary": "",
+      "publishedAt": "2026-12-30T17:21:28.000Z",
+      "author": "speckx",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51121362",
+      "metrics": {
+        "points": 351,
+        "comments": 214
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "c158a9dfb67d38bb"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "summary": "",
+      "publishedAt": "2026-12-30T16:34:35.000Z",
+      "author": "idempotent_",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51120843",
+      "metrics": {
+        "points": 441,
+        "comments": 142
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "0c33e5b94be3f50e"
+    },
+    {
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "summary": "",
+      "publishedAt": "2026-12-30T09:22:20.000Z",
+      "author": "ndr",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51116563",
+      "metrics": {
+        "points": 81,
+        "comments": 29
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "304663f90218babf"
+    },
+    {
+      "title": "Running Windows NT on a PlayStation 2",
+      "url": "https://rgsilva.com/blog/ps2-nt",
+      "summary": "",
+      "publishedAt": "2026-12-30T22:37:27.000Z",
+      "author": "zdw",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51125610",
+      "metrics": {
+        "points": 56,
+        "comments": 37
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "6ece45ae13e94d25"
+    },
+    {
+      "title": "What's Under VLC's Santa Hat?",
+      "url": "https://priyavr.at/blog/vlc-santa-hat",
+      "summary": "",
+      "publishedAt": "2026-12-28T04:06:03.000Z",
+      "author": "prvt",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51081645",
+      "metrics": {
+        "points": 25,
+        "comments": 15
+      },
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "category": "community",
+      "id": "e692c38a82ba066f"
+    },
+    {
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "publishedAt": "2026-12-30T13:32:06.000Z",
+      "author": "杰西卡",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "aa301e3760009949"
+    },
+    {
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "summary": "10余款新品齐发，开发者突破100万",
+      "publishedAt": "2026-12-30T11:51:56.000Z",
+      "author": "十三",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "cb77446a5e9e56c0"
+    },
+    {
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "publishedAt": "2026-12-30T10:13:28.000Z",
+      "author": "量子位的朋友们",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "21f40f37872a571d"
+    },
+    {
+      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "url": "https://www.qbitai.com/2026/12/520106.html",
+      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+      "publishedAt": "2026-12-30T08:09:17.000Z",
+      "author": "量子位的朋友们",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "ec17d9f5afcb7bd9"
+    },
+    {
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+      "publishedAt": "2026-12-30T07:52:09.000Z",
+      "author": "量子位的朋友们",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "7000b664b82570c1"
+    },
+    {
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "url": "https://www.qbitai.com/2026/12/520088.html",
+      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+      "publishedAt": "2026-12-30T06:13:28.000Z",
+      "author": "量子位的朋友们",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "47bfe8ae3eb20432"
+    },
+    {
+      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "url": "https://www.qbitai.com/2026/12/520085.html",
+      "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+      "publishedAt": "2026-12-30T06:06:28.000Z",
+      "author": "量子位的朋友们",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "219dc5ce2571b309"
+    },
+    {
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+      "url": "https://www.qbitai.com/2026/12/520070.html",
+      "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+      "publishedAt": "2026-12-29T09:43:52.000Z",
+      "author": "量子位的朋友们",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "category": "cn",
+      "id": "02e32e78a6a42310"
+    },
+    {
+      "title": "哈勃发现一颗正被母星磁虹吸的行星",
+      "url": "https://www.solidot.org/story?sid=86301",
+      "summary": "NASA 哈勃太空望远镜发现一颗太靠近母星，正被母星磁场虹吸的系外行星。这颗海王星大小的行星被称为 DS Tucanae A b，距离母星 DS Tuc A 大约 1300 万公里，公转一周仅八天。DS Tuc A 是一颗年轻的类太阳恒星，距离地球仅 140 光年。对行星的大气观测发现，其氢气正以每秒 100 到 400 公里被恒星吸取。研究人员估计，行星物质流失的速度可能超过每 10 亿年损失相当于四个地球质量的物质。这颗行星的质量不足地球的 15 倍，意味着其庞大的大气层最终可能会完全蒸发殆尽，仅剩一个致密的岩石内核。",
+      "publishedAt": "2026-12-30T16:01:27.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "7909eef18dd03058"
+    },
+    {
+      "title": "SpaceX 计划建造月球通信网络",
+      "url": "https://www.solidot.org/story?sid=86300",
+      "summary": "SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink。该系统设计为月球表面以及地月空间提供通信连接。SpaceX 将月球 Lunarlink 星座比作地球上的 Starlink 卫星互联网服务。根据 SpaceX 递交到美国 FTC 的申请，Lunarlink 通信网络将包含 288 颗绕月球运行的卫星以及 317 颗位于地月空间之间的卫星。申请文件未披露 Lunarlink 的预计成本或融资方案。SpaceX 表示，Lunarlink 有望在未来几年内降低月球探测任务的成本。",
+      "publishedAt": "2026-12-30T15:40:32.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "642661a143158584"
+    },
+    {
+      "title": "监控视频拍到熊本地震断层破裂瞬间",
+      "url": "https://www.solidot.org/story?sid=86299",
+      "summary": "7 月 28 日傍晚，日本南部发生 6.8 级地震。这场熊本地震由日奈久断层滑动引发，该断层横穿九州岛，菲律宾海板块正在此处向欧亚板块下方俯冲。地震产生的地震波撼动整座岛屿，数百栋建筑被毁，39 人遇难。超过 120 万人感受到强烈震动，部分震感远传至韩国。日本东京大学的研究人员拿到了当地居民的监控录像，这也是首次同时拍到地震造成的地表破裂以及伴随而来的震动，让人们能够以前所未有的视角，观察断层破裂附近地震是如何发生的。视频中可见，地表破裂造成土体水平位移约 1.5 米、垂直位移约 1 米。研究人员仔细分析了这段录像、地震监测记录以及野外调查数据，识别出两波独立的震动脉冲。第一波由地下断层破裂引发，持续约 1 秒；数秒之后，破裂抵达地表，触发第二波强烈震动。两则地震视频可从论文支持信息中下载。",
+      "publishedAt": "2026-12-30T10:31:22.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "17759f6d12a45919"
+    },
+    {
+      "title": "自然网站恢复上线",
+      "url": "https://www.solidot.org/story?sid=86298",
+      "summary": "期刊出版商施普林格·自然(Springer Nature)旗下平台 nature.com 和 Springer Nature Link 在下线超过五天之后恢复了上线。随着最后检查工作的完成，平台其他功能也将陆续恢复。此外，其科研论文的出版将于本周恢复；有关新提交的稿件，将在未来几天提供情况更新。其网络安全团队仍在外部专家的支持下继续调查此次事件。这次网络安全事件发生后，施普林格·自然采取了预防性措施，暂时关闭了相关系统和平台，以保护数据和科研信息安全。目前，没有证据表明科研记录受到了影响。",
+      "publishedAt": "2026-12-30T10:10:56.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "7d4fc5dfde1e2a5f"
+    },
+    {
+      "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+      "url": "https://www.solidot.org/story?sid=86297",
+      "summary": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。”汪滔去年被扎克伯格（Mark Zuckerberg）挑选出来去领导该公司的 AI 实验室 Meta Superintelligence Labs。他在会上反复强调，AI 作为一种技术将取代人类劳动者，可能会对社会造成伤害。“我们将意识到，AI 在赚钱上显然比我们更强。我们简直是蠢货。人类太蠢了。在做生意上 AI 绝对会比人类更胜一筹。”他表示加入 Meta 是因为该公司属于少数几家将掌控全球经济的 AI 实验室之一。他称自己有“不祥的预感”：少数科技巨头将变成一个虹吸管，一点点掏空整个人类社会与经济，就像在吸食骨髓。与其在事后变成一具枯骨，不如加入参与这一人类历史事件。他认为，AI 所创造的巨大财富将促使各国政府转型为福利国家。而在由 AI 主导的社会中，全球民众需要寻找新…",
+      "publishedAt": "2026-12-30T10:01:12.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "9e82afe8c7a8a943"
+    },
+    {
+      "title": "原昌宏从围棋中获得 QR 码的灵感",
+      "url": "https://www.solidot.org/story?sid=86296",
+      "summary": "日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。1980 年他开始在电装工作时，其任务是开发条形码读取器。他开发的读取器在便利店、汽车制造和零售业广泛使用，但条形码的局限性也很快凸显出来。使用者抱怨条形码承载的信息量太少，读取太耗时间。原昌宏从 1992 年起花了两年时间去开发一种全新的二维码。为了能快速读取二维码，首先需要让读取设备知道二维码位于何处。他设想添加标记去指示二维码的位置，方法是寻找一种在常规印刷品中极少出现的比例。在分析了收集的大量印刷品之后，他的团队发现了一个罕见的黑白黑白黑宽度比例——1:1:3:1:1。他使用类似围棋棋盘布局的方法去平衡黑白区域的分布，以及受围棋对弈设计出畸变校正功能。1994 年二维码诞生了。条形码仅能容纳约 20 位数字信息，而二维码则最多可容纳 7089 位数字，或约 1800 个汉字。日本电装公司没有对二维码收取专利费，而是希望通过普及二维码推动其读取设备的销售。",
+      "publishedAt": "2026-12-30T09:08:11.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "f1ae90fa2deeb4a8"
+    },
+    {
+      "title": "AI 音乐人在 Spotify 上大量流失听众",
+      "url": "https://www.solidot.org/story?sid=86295",
+      "summary": "对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77 亿增至 9 月底的 7.88 亿。人类音乐人也在流失听众，但下滑幅度没有如此巨大，有 1 万以上听众的人类音乐人的平均降幅为 19%，只有 2 位人类音乐人的听众数流失了一半甚至更多。AI 音乐的数量比以往任何时候都要多，但听众并没有转移到新的 AI 音乐人。",
+      "publishedAt": "2026-12-30T07:43:47.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "3599869ec815ae5d"
+    },
+    {
+      "title": "glibc 发现有 26 年历史的无密码本地 root 提权漏洞",
+      "url": "https://www.solidot.org/story?sid=86294",
+      "summary": "广泛使用的 GNU libc 库（glibc）被发现了一个有 26 年历史的、无需密码就能在本地获得 root 权限的漏洞。 问题的根源是 glibc 对环境变量 OUTPUT_CHARSET 的处理不当，组合其它缺陷，攻击者很容易就能获得 root 权限。使用 glibc 的发行版 Debian、Ubuntu、RHEL、Fedora、Amazon Linux、SUSE 和 Arch 基本都受到影响，安全补丁已在本月初释出。",
+      "publishedAt": "2026-12-30T07:00:55.000Z",
+      "author": "",
+      "sourceId": "solidot",
+      "sourceName": "Solidot",
+      "category": "cn",
+      "id": "01143dd356e277cb"
+    },
+    {
+      "title": "转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB",
+      "url": "https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz",
+      "summary": "",
+      "publishedAt": "2026-12-31T11:22:11.000Z",
+      "author": "王斌",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "012d1eb06cfc7fea"
+    },
+    {
+      "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
+      "url": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m",
+      "summary": "",
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "author": "作者：Daniel Curtis",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "97c026a1e9e64785"
+    },
+    {
+      "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
+      "url": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4",
+      "summary": "",
+      "publishedAt": "2026-12-31T10:40:21.000Z",
+      "author": "李冬梅",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "b0a5aefbe1388c59"
+    },
+    {
+      "title": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付",
+      "url": "https://www.infoq.cn/article/jykKeNfwExF3imqZfjEM",
+      "summary": "",
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "author": "作者： Matt Saunders",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "c6be31602c769e26"
+    },
+    {
+      "title": "邀您参与：2026 WorkBuddy企业版年度评选！",
+      "url": "https://www.infoq.cn/article/sO7irahYBCZD4916Q8iB",
+      "summary": "",
+      "publishedAt": "2026-12-31T09:00:00.000Z",
+      "author": "腾讯云",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "57a2fb57d3b5a397"
+    },
+    {
+      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+      "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC",
+      "summary": "",
+      "publishedAt": "2026-12-30T20:30:14.000Z",
+      "author": "李冬梅",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "category": "cn",
+      "id": "7db144f8631a9684"
+    },
+    {
+      "title": "glibc 修复隐藏了 26 年的漏洞，普通用户无需密码即可提权 Root",
+      "url": "https://www.oschina.net/news/504673/glibc-local-privilege-escalation",
+      "summary": "11 月 11 日，安全研究团队 Wakefield 向 glibc 安全团队提交了一份报告和一个补丁。漏洞编号 CVE-2026-136270，CVSS 3.1 评分 7.8，属高危。NVD 的记录显示，受影响的版本从 glibc 2.2 一直到 2.44，跨度 26 年。12 月 8 日，glibc 与各发行版同步发布了修复更新。 根据报告，该漏洞因 glibc 对环境变量处理不当导致。L...",
+      "publishedAt": "2026-12-31T03:46:52.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "18517bfe53f8536d"
+    },
+    {
+      "title": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
+      "url": "https://www.oschina.net/news/504672",
+      "summary": "在 12 月初于拉斯维加斯举办的第十五届 re:Invent 上，亚马逊云科技围绕 \"如何把 Agent 从演示带向生产\" 这一核心命题，发布了一系列新品与升级，覆盖面向Agent的5层技术栈：芯片算力、数据、推理、Agent 平台与 Agentic 应用。 亚马逊云科技 CEO Matt Garman 观察到，如今云上公网流量中已有相当一部分由 Agent 产生。过...",
+      "publishedAt": "2026-12-31T02:57:41.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "878998bfd45878da"
+    },
+    {
+      "title": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞",
+      "url": "https://www.oschina.net/news/504669",
+      "summary": "介绍 建议使用 CatchAdmin V5 的项目尽快升级。 旧版插件安装器在特定条件下可能允许未登录用户执行系统命令。V5.4.2 将插件管理器移入开发依赖，生产环境禁用插件管理功能。 从 V5.4.1 升级时，请同步更新前后端和 Composer 依赖。本次更新还限制了可上传的文...",
+      "publishedAt": "2026-12-30T23:44:15.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "3802a1253a5d9059"
+    },
+    {
+      "title": "Hikyuu 3.0.5 发布，超高速开源量化交易框架",
+      "url": "https://www.oschina.net/news/504668",
+      "summary": "Hikyuu Quant Framework 基于 C++/Python 的开源量化研究框架：金融与交易正确性优先，策略与组合同构、可任意深度嵌套、部件自由替换的高性能量化引擎。内核是交易理论与金融语义的完整与正确 —— 不让一个「能跑通」却不成立的策略，被当成结论。 3.0.5 版本主要更新 :rocket: 新增特性 feat(report): 新增因子分析报...",
+      "publishedAt": "2026-12-30T19:22:51.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "9b46c5c4ca5ef4b9"
+    },
+    {
+      "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+      "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+      "summary": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon。 公告由 Google 安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名。同日，母公司 Alph...",
+      "publishedAt": "2026-12-30T11:22:10.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "7777fdab09639001"
+    },
+    {
+      "title": "分布式性能优化-关键基础设施",
+      "url": "https://my.oschina.net/xiandafu/blog/19873779",
+      "summary": "随着30年来，企业使用分布式系统构建越来越多的应用，比如电商，物联网，OA，ERP。分布式系统架构对于企业系统来说不再是一个难点，新的难点变成如何确保这套架构是高可用高性能。分布式架构性能即依赖单个服务的高可用和高性能（本书大部分内容覆盖这部分），也依赖的基础设施的高可用高性能，架构师对基础设施选型以及...",
+      "publishedAt": "2026-12-30T11:07:57.000Z",
+      "author": "",
+      "sourceId": "oschina",
+      "sourceName": "开源中国",
+      "category": "cn",
+      "id": "676bb07fec43c535"
+    }
+  ],
+  "reports": [
+    {
+      "id": "arxiv-cs-ai",
+      "name": "arXiv cs.AI",
+      "category": "papers",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "name": "arXiv cs.LG",
+      "category": "papers",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "arxiv-cs-cl",
+      "name": "arXiv cs.CL",
+      "category": "papers",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "category": "research",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "category": "research",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "category": "research",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "import-ai",
+      "name": "Import AI",
+      "category": "research",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "mit-tech-review",
+      "name": "MIT Technology Review",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "the-verge-ai",
+      "name": "The Verge AI",
+      "category": "research",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Developer",
+      "category": "research",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "bair",
+      "name": "BAIR",
+      "category": "research",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "category": "opensource",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "category": "opensource",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "category": "community",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "category": "cn",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "leiphone",
+      "name": "雷峰网",
+      "category": "cn",
+      "status": "error",
+      "count": 0,
+      "message": "HTTP 403 for https://www.leiphone.com/feed"
+    },
+    {
+      "id": "solidot",
+      "name": "Solidot",
+      "category": "cn",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "category": "cn",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "oschina",
+      "name": "开源中国",
+      "category": "cn",
+      "status": "ok",
+      "count": 6
+    }
+  ]
+}
